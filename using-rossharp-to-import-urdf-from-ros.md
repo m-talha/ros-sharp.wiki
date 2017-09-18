@@ -1,4 +1,4 @@
-# Using [ROSsharp](./) to import URDF from ROS into Unity
+# Using [ROSsharp](https://github.com/siemens/ros-sharp) to import URDF from ROS into Unity
 
 In this tutorial we will start with an empty Unity project and walk through the setup required to enable `ROSsharp` to import URDFs from:
 - a local directory containing the `.urdf` file and the associated mesh files (`.dae`)
@@ -8,7 +8,7 @@ In this tutorial we will start with an empty Unity project and walk through the 
 1. Compile the projects `ROSbridgeClient` and `URDFsharp`. Ensure that the required external dependencies are included.
 2. Open an empty Unity project. Note: An existing Unity project will also work; we use an empty project only for illustrative purposes.
 3. If not present already, create the following folders in the `Assets` folder and include the following DLLs:
-  * In the folder `Assets/Plugins`: 
+  * In the folder `Assets/Plugins`:
   	* `URDFImporter.dll` (from `URDFsharp/URDFImporter/bin/Debug`)
   * In the folder `Assets/Editor/Plugins`:
   	* `ROSbridgeClient.dll` (from `ROSbridgeClient/bin/Debug`)
@@ -36,9 +36,9 @@ Only `.dae` mesh files are supported currently. Other formats (such as `.stl`) w
 
 This operation only loads the robot as a GameObject with `Hinge Joints` specified for all joints of type `continuous` or `revolute` as specified in the URDF. There is no dependency on ROS at this point.
 
-## Use Case 2: Importing URDF from running ROS instance 
+## Use Case 2: Importing URDF from running ROS instance
 #### (RViz-like functionality with Joint State Control)
-In this case we have a ROS instance running either locally or on a separate machine on the same network where the `robot_description` parameter carries the URDF of the robot. 
+In this case we have a ROS instance running either locally or on a separate machine on the same network where the `robot_description` parameter carries the URDF of the robot.
 
 ### ROS setup hints
 
@@ -53,11 +53,11 @@ git clone https://github.com/RobotWebTools/rosbridge_suite.git
 ```
 <launch>
 	<arg name="gui" default="true"/>
-    
+
 	<param name="robot/name" value="huboplus"/>
 	<param name="robot_description" textfile="$(find hubo_description)/urdf/huboplus.urdf"/>
 	<param name="use_gui" value="$(arg gui)"/>
-    
+
 	<node name="joint_state_publisher" pkg="joint_state_publisher" type="joint_state_publisher"/>
 	<node name="robot_state_publisher" pkg="robot_state_publisher" type="state_publisher"/>
 
@@ -76,11 +76,11 @@ Let us look at each line in detail.
 ...defines an argument that controls whether or not the `joint-state-controller` displays a GUI that consists of sliders to specify the position of each joint.
 ```
 <param name="robot/name" value="huboplus"/>
-``` 
+```
 ...defines a parameter on the parameter server that specifies the name of the robot.
 ```
 <param name="robot_description" textfile="$(find hubo_description)/urdf/huboplus.urdf"/>
-``` 
+```
 ...makes the URDF of the robot available on the parameter server.
 ```
 <node name="joint_state_publisher" pkg="joint_state_publisher" type="joint_state_publisher"/>
