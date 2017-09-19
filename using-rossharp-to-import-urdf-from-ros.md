@@ -1,13 +1,17 @@
-# Using [ROSsharp](https://github.com/siemens/ros-sharp) to import URDF from ROS into Unity
+# Using [ROS#](https://github.com/siemens/ros-sharp) to import URDF from ROS into Unity
 
-In this tutorial we will start with an empty Unity project and walk through the setup required to enable `ROSsharp` to import URDFs from:
+In this tutorial we will start with an empty Unity project and walk through the setup required to enable `ROS#` to import URDFs from:
 - a local directory containing the `.urdf` file and the associated mesh files (`.dae`)
 - a running ROS instance publishing the `.urdf` as `robot_description` parameter on the parameter server.
 
 ## Initial Setup
-1. Compile the projects `ROSbridgeClient` and `URDFsharp`. Ensure that the required external dependencies are included.
-2. Open an empty Unity project. Note: An existing Unity project will also work; we use an empty project only for illustrative purposes.
-3. If not present already, create the following folders in the `Assets` folder and include the following DLLs:
+1. Include external dependencies.
+ * In the Visual Studio Solution Explorer URDFImporter -> right click on References -> Add Reference
+ * Browse to Unity DLLs (`C:\Program Files\Unity\Editor\Data\Managed`)
+ * Select `UnityEditor.dll` and `UnityEngine.dll`
+2. Compile the projects `ROSbridgeClient` and `URDFsharp`.
+3. Open an empty Unity project. Note: An existing Unity project will also work; we use an empty project only for illustrative purposes.
+4. If not present already, create the following folders in the `Assets` folder and include the following DLLs:
   * In the folder `Assets/Plugins`:
   	* `URDFImporter.dll` (from `URDFsharp/URDFImporter/bin/Debug`)
   * In the folder `Assets/Editor/Plugins`:
