@@ -21,8 +21,8 @@ In this tutorial we will start with an empty Unity project and walk through the 
   	* `URDFImporterEditor.dll` (from `URDFsharp/URDFImporterEditor/bin/Debug`)
 
 That completes the setup. Once the plugins have been loaded the following new menu items will show up:
-  * `Rosbridge > Export URDF Unity Asset Package`
-  * `Rosbridge > Import URDF Assets`
+  * `ROSbridge > Export URDF Unity Asset Package`
+  * `ROSbridge > Import URDF Assets`
   * `GameObject > 3D Object > URDF Model`
 
 ## Use Case 1: Importing URDF from a local directory
