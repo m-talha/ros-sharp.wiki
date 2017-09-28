@@ -39,9 +39,9 @@ Now your setup is complete and [ROSBridgeClient](https://github.com/siemens/ros-
 Once the plugins have been loaded, the following new menu items will show up:
 * `ROSbridge > Export URDF Unity Asset Package`
 * `ROSbridge > Import URDF Assets...`
-![ROSbridge in Unity](img/Unity ROSbridge.png)
+![ROSbridge in Unity](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/Unity ROSbridge.png)
 * `GameObject > 3D Object > URDF Model`
-![URDF# in Unity](img/Unity URDF Model.png)
+![URDF# in Unity](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/Unity URDF Model.png)
 
 ### Installing and Setting up [Ubuntu](https://www.ubuntu.com/) on [Oracle VM VirtualBox](https://www.virtualbox.org/)
 * follow [this tutorial](https://linus.nci.nih.gov/bdge/installUbuntu.html)
@@ -51,22 +51,22 @@ As the [ROSBridgeClient](https://github.com/siemens/ros-sharp/tree/master/ROSbri
 
 In the settings of the [Ubuntu](https://www.ubuntu.com/) VM add two network adapters.
  * Host-only Adapter
- ![Host-only Adapter](img/Host only.png)
+ ![Host-only Adapter](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/Host only.png)
  * Network Bridge
- ![Network Bridge](img/Network Bridge.png)
+ ![Network Bridge](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/Network Bridge.png)
 In both set the Promiscuous mode to `allow for all VMs`
 
 When checking the network configuration in [Ubuntu](https://www.ubuntu.com/) using the command<br />
 `$ ifconfg`<br />
 the output should be similiar to the following:<br />
-![Network Bridge](img/ifconfig.png)
+![Network Bridge](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/ifconfig.png)
 The highlighted IP address is the IP address of the [ROSbridge WebSocket](http://wiki.ros.org/rosbridge_suite?distro=kinetic) and will be needed in [Unity 3D](https://unity3d.com/) in the last section (`Importing .urdf to Unity 3D from ROS`) of this tutorial.
 
-### Installing and Setting up [ROS](http://www.ros.org/) on the [Ubuntu](https://www.ubuntu.com/) VM
+## Installing and Setting up [ROS](http://www.ros.org/) on the [Ubuntu](https://www.ubuntu.com/) VM
 * follow [this tutorial](http://wiki.ros.org/kinetic/Installation/Ubuntu) to install [ROS](http://www.ros.org/) Kinetic
 * follow [this tutorial](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) to install and configure the  [ROS](http://www.ros.org/) environment
 
-#### [ROS](http://www.ros.org/) setup hints
+### [ROS](http://www.ros.org/) setup hints
 * Clone the `rosbridge-suite` into the `src` folder of your catkin workspace
 ```
 git clone https://github.com/RobotWebTools/rosbridge_suite.git
@@ -215,10 +215,10 @@ registered capabilities (classes):
 ```
 
 Furthermore the `joint-state-controller` GUI containing sliders for each joint appears.<br />
-![roslaunch urdf_exporter](img/joint_state_controller.png)
+![roslaunch urdf_exporter](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/joint_state_controller.png)
 * In [Unity 3D](https://unity3d.com/) go to `ROSbridge` > `Import URDF Assets...` and a dialog box appears
 * Change the address to the IP address of `enp0s8` mentioned earlier in this tutorial (in the section `Setting up the network`) and the port `9090` as displayed in the `roslaunch` terminal. `ws://xxx.xxx.xxx.xxx:9090`
-![UrdfImporter](img/URDFImporter.png)
+![UrdfImporter](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/URDFImporter.png)
 * Clicking the button `Read Robot Description` initiates the import and leads to the following output in the `roslaunch` terminal:
 
 ```
@@ -257,9 +257,9 @@ Furthermore the `joint-state-controller` GUI containing sliders for each joint a
 ```
 
 * Another dialog box appears
-![URDF Assets imported](img/URDF Assets imported.png)
+![URDF Assets imported](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/URDF Assets imported.png)
 * Clicking `Yes` leads to a creation of a GameObject in the scene with all the joints mapped to the joints in the URDF as published in the `/joint_states` topic.
-![Robot in Unity](img/Robot in Unity.png)
+![Robot in Unity](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/Robot in Unity.png)
 * When the `Play` button in pressed, the ROS terminal will show that a client has connected:
 ```
 [INFO] [1503941527.383088]: Client connected.  1 clients total.
