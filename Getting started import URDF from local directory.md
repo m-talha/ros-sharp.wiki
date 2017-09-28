@@ -52,12 +52,12 @@ git clone https://github.com/tork-a/rtmros_nextage
 ```
 <blockquote>
 <p><strong>Note:</strong>
-In principle, any robot can be used, but only `.dae` mesh files are supported currently. Other formats (such as `.stl`) will be supported in the future.
+In principle, any robot can be used, but only .dae mesh files are supported currently. Other formats (such as .stl) will be supported in the future.
 </blockquote>
 <blockquote>
 <p><strong>Note:</strong>
-Unfortunately the structure and location of the [URDF](http://wiki.ros.org/urdf) varies from robot to robot. To allow [URDF#](https://github.com/siemens/ros-sharp/tree/master/URDFsharp) to find the [URDF](http://wiki.ros.org/urdf) it has to be located in this path:
- `/PATH_TO_YOUR_UNITY_PROJECT/Assets/Urdf/ROBOT_FOLDER/`
+Unfortunately the structure and location of the .urdf varies from robot to robot. To allow URDF# to find the .urdf it has to be located in this path:
+/PATH_TO_YOUR_UNITY_PROJECT/Assets/Urdf/ROBOT_FOLDER
 </blockquote>
 
 When taking the [NextageOpen](http://nextage.kawada.jp/en/open/) robot as an example, it can be seen that the [URDF](http://wiki.ros.org/urdf) (`NextageOpen.urdf`) is located in:<br /> `/PATH_TO_YOUR_UNITY_PROJECT/Assets/Urdf/rtmros_nextage/nextage_description/urdf`<br />

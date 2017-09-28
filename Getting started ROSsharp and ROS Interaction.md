@@ -78,7 +78,7 @@ git clone https://github.com/RobotWebTools/rosbridge_suite.git
 In order to import URDF from [ROS](http://www.ros.org/) to [Unity3D](https://unity3d.com/) a running ROS instance publishing the `.urdf` as `robot_description` parameter on the parameter server is required.
 <blockquote>
 <p><strong>Note:</strong>
-In principle, any robot can be used, but only `.dae` mesh files are supported currently. Other formats (such as `.stl`) will be supported in the future.
+In principle, any robot can be used, but only .dae mesh files are supported currently. Other formats (such as .stl) will be supported in the future.
 </blockquote>
 
 In this tutorial the robot [NextageOpen](http://nextage.kawada.jp/en/open/) is used as an example.
