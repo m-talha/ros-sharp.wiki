@@ -38,10 +38,10 @@ Therefor, we use a Windows host machine, install [Unity 3D](https://unity3d.com/
 Now your setup is complete and [ROSBridgeClient](https://github.com/siemens/ros-sharp/tree/master/ROSbridgeClient) and [URDF#](https://github.com/siemens/ros-sharp/tree/master/URDFsharp) are included in your [Unity 3D](https://unity3d.com/) project.
 Once the plugins have been loaded, the following new menu items will show up:
 * `ROSbridge > Export URDF Unity Asset Package`
-* `ROSbridge > Import URDF Assets...`
-![ROSbridge in Unity](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/Unity ROSbridge.png)
-* `GameObject > 3D Object > URDF Model`
-![URDF# in Unity](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/Unity URDF Model.png)
+* `ROSbridge > Import URDF Assets...`<br />
+![ROSbridge in Unity](/img/Unity ROSbridge.png)<br />
+* `GameObject > 3D Object > URDF Model`<br />
+![URDF# in Unity](/img/Unity URDF Model.png)<br />
 
 ### Installing and Setting up [Ubuntu](https://www.ubuntu.com/) on [Oracle VM VirtualBox](https://www.virtualbox.org/)
 * follow [this tutorial](https://linus.nci.nih.gov/bdge/installUbuntu.html)
@@ -49,24 +49,24 @@ Once the plugins have been loaded, the following new menu items will show up:
 #### Setting up the network
 As the [ROSBridgeClient](https://github.com/siemens/ros-sharp/tree/master/ROSbridgeClient) should run in [Unity 3D](https://unity3d.com/) on Windows and the [ROSBridgeServer](http://wiki.ros.org/rosbridge_server?distro=kinetic) should run on [Ubuntu](https://www.ubuntu.com/), the following network properties are needed, especially if the computer is behind a company proxy.
 
-In the settings of the [Ubuntu](https://www.ubuntu.com/) VM add two network adapters.
- * Host-only Adapter
- ![Host-only Adapter](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/Host only.png)
- * Network Bridge
- ![Network Bridge](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/Network Bridge.png)
+In the settings of the [Ubuntu](https://www.ubuntu.com/) VM add two new network adapters.
+ * Host-only Adapter<br />
+ ![Host-only Adapter](/img/Host only.png)<br />
+ * Network Bridge<br />
+ ![Network Bridge](/img/Network Bridge.png)<br />
 In both set the Promiscuous mode to `allow for all VMs`
 
 When checking the network configuration in [Ubuntu](https://www.ubuntu.com/) using the command<br />
 `$ ifconfg`<br />
 the output should be similiar to the following:<br />
-![Network Bridge](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/ifconfig.png)
+![ifconfig](/img/ifconfig.png)<br />
 The highlighted IP address is the IP address of the [ROSbridge WebSocket](http://wiki.ros.org/rosbridge_suite?distro=kinetic) and will be needed in [Unity 3D](https://unity3d.com/) in the last section (`Importing .urdf to Unity 3D from ROS`) of this tutorial.
 
-## Installing and Setting up [ROS](http://www.ros.org/) on the [Ubuntu](https://www.ubuntu.com/) VM
+### Installing and Setting up [ROS](http://www.ros.org/) on the [Ubuntu](https://www.ubuntu.com/) VM
 * follow [this tutorial](http://wiki.ros.org/kinetic/Installation/Ubuntu) to install [ROS](http://www.ros.org/) Kinetic
 * follow [this tutorial](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) to install and configure the  [ROS](http://www.ros.org/) environment
 
-### [ROS](http://www.ros.org/) setup hints
+#### [ROS](http://www.ros.org/) setup hints
 * Clone the `rosbridge-suite` into the `src` folder of your catkin workspace
 ```
 git clone https://github.com/RobotWebTools/rosbridge_suite.git
@@ -148,14 +148,14 @@ $ roslaunch file_server urdf_exporter.launch
 You should get an output similar to the following:
 
 ```
-verena@verena-VirtualBox:~$ roslaunch file_server urdf_exporter.launch
-... logging to /home/verena/.ros/log/ca9d24b2-a389-11e7-9590-080027a77078/roslaunch-verena-VirtualBox-6632.log
+verena@verena-VirtualBox:~$ roslaunch file_server file_server.launch
+... logging to /home/verena/.ros/log/2ff20c20-a375-11e7-9590-080027a77078/roslaunch-verena-VirtualBox-4869.log
 Checking log directory for disk usage. This may take awhile.
 Press Ctrl-C to interrupt
 Done checking log file disk usage. Usage is <1GB.
 
 WARN: unrecognized 'param' tag in <include> tag
-started roslaunch server http://verena-VirtualBox:34915/
+started roslaunch server http://verena-VirtualBox:38515/
 
 SUMMARY
 ========
@@ -190,18 +190,18 @@ NODES
     rosbridge_websocket (rosbridge_server/rosbridge_websocket)
 
 auto-starting new master
-process[master]: started with pid [6643]
+process[master]: started with pid [4880]
 ROS_MASTER_URI=http://localhost:11311
 
-setting /run_id to ca9d24b2-a389-11e7-9590-080027a77078
-process[rosout-1]: started with pid [6656]
+setting /run_id to 2ff20c20-a375-11e7-9590-080027a77078
+process[rosout-1]: started with pid [4893]
 started core service [/rosout]
-process[joint_state_publisher-2]: started with pid [6672]
-process[robot_state_publisher-3]: started with pid [6674]
-process[rosbridge_websocket-4]: started with pid [6675]
-process[rosapi-5]: started with pid [6684]
-process[file_server-6]: started with pid [6688]
-[ INFO] [1506519787.344791281]: ROSbridge File Server initialized.
+process[joint_state_publisher-2]: started with pid [4907]
+process[robot_state_publisher-3]: started with pid [4911]
+process[rosbridge_websocket-4]: started with pid [4912]
+process[rosapi-5]: started with pid [4913]
+process[file_server-6]: started with pid [4926]
+[ INFO] [1506510937.914012918]: ROSbridge File Server initialized.
 registered capabilities (classes):
  - rosbridge_library.capabilities.call_service.CallService
  - rosbridge_library.capabilities.advertise.Advertise
@@ -211,15 +211,16 @@ registered capabilities (classes):
  - rosbridge_library.capabilities.advertise_service.AdvertiseService
  - rosbridge_library.capabilities.service_response.ServiceResponse
  - rosbridge_library.capabilities.unadvertise_service.UnadvertiseService
-[INFO] [1506519787.982050]: Rosbridge WebSocket server started on port 9090
+[INFO] [1506510938.594029]: Rosbridge WebSocket server started on port 9090
+
 ```
 
 Furthermore the `joint-state-controller` GUI containing sliders for each joint appears.<br />
-![roslaunch urdf_exporter](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/joint_state_controller.png)
+![roslaunch urdf_exporter](/img/joint_state_controller.png)<br />
 * In [Unity 3D](https://unity3d.com/) go to `ROSbridge` > `Import URDF Assets...` and a dialog box appears
-* Change the address to the IP address of `enp0s8` mentioned earlier in this tutorial (in the section `Setting up the network`) and the port `9090` as displayed in the `roslaunch` terminal. `ws://xxx.xxx.xxx.xxx:9090`
-![UrdfImporter](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/URDFImporter.png)
-* Clicking the button `Read Robot Description` initiates the import and leads to the following output in the `roslaunch` terminal:
+* Change the address to the IP address of `enp0s8` mentioned earlier in this tutorial (in the section `Setting up the network`) and the port to `9090` as displayed in the `roslaunch` terminal. `ws://xxx.xxx.xxx.xxx:9090`<br />
+![UrdfImporter](/img/URDFImporter.png)<br />
+* Clicking the button `Read Robot Description` initiates the import and leads to the following output in the `roslaunch` terminal
 
 ```
 [INFO] [1506521486.765721]: Client connected.  1 clients total.
@@ -253,13 +254,13 @@ Furthermore the `joint-state-controller` GUI containing sliders for each joint a
 
 [ INFO] [1506521487.658193576]: get_file request: package://nextage_description/urdf/meshes/RARM_JOINT4_Link_mesh.dae
 
-[ INFO] [1506521487.705067591]: get_file request: package://nextage_description/urdf/meshes/RARM_JOINT5_Link_mesh.dae
+[ INF
+O] [1506521487.705067591]: get_file request: package://nextage_description/urdf/meshes/RARM_JOINT5_Link_mesh.dae
 ```
-
-* Another dialog box appears
-![URDF Assets imported](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/URDF Assets imported.png)
-* Clicking `Yes` leads to a creation of a GameObject in the scene with all the joints mapped to the joints in the URDF as published in the `/joint_states` topic.
-![Robot in Unity](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/Robot in Unity.png)
+* Another dialog box appears<br />
+![URDF Assets imported](img/URDF Assets imported.png)<br />
+* Clicking `Yes` leads to a creation of a GameObject in the scene with all the joints mapped to the joints in the URDF as published in the `/joint_states` topic.<br />
+![Robot in Unity](img/Robot in Unity.png)<br />
 * When the `Play` button in pressed, the ROS terminal will show that a client has connected:
 ```
 [INFO] [1503941527.383088]: Client connected.  1 clients total.
