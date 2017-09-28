@@ -39,9 +39,9 @@ Now your setup is complete and [ROSBridgeClient](https://github.com/siemens/ros-
 Once the plugins have been loaded, the following new menu items will show up:
 * `ROSbridge > Export URDF Unity Asset Package`
 * `ROSbridge > Import URDF Assets...`<br />
-![ROSbridge in Unity](/img/Unity ROSbridge.png)<br />
+![ROSbridge in Unity](img/UnityROSbridge.png)<br />
 * `GameObject > 3D Object > URDF Model`<br />
-![URDF# in Unity](/img/Unity URDF Model.png)<br />
+![URDF# in Unity](img/UnityURDFModel.png)<br />
 
 ### Installing and Setting up [Ubuntu](https://www.ubuntu.com/) on [Oracle VM VirtualBox](https://www.virtualbox.org/)
 * follow [this tutorial](https://linus.nci.nih.gov/bdge/installUbuntu.html)
@@ -51,15 +51,15 @@ As the [ROSBridgeClient](https://github.com/siemens/ros-sharp/tree/master/ROSbri
 
 In the settings of the [Ubuntu](https://www.ubuntu.com/) VM add two new network adapters.
  * Host-only Adapter<br />
- ![Host-only Adapter](/img/Host only.png)<br />
+ ![Host-only Adapter](img/HostOnly.PNG)<br />
  * Network Bridge<br />
- ![Network Bridge](/img/Network Bridge.png)<br />
+ ![Network Bridge](img/NetworkBridge.PNG)<br />
 In both set the Promiscuous mode to `allow for all VMs`
 
 When checking the network configuration in [Ubuntu](https://www.ubuntu.com/) using the command<br />
 `$ ifconfg`<br />
 the output should be similiar to the following:<br />
-![ifconfig](/img/ifconfig.png)<br />
+![ifconfig](img/ifconfig.PNG)<br />
 The highlighted IP address is the IP address of the [ROSbridge WebSocket](http://wiki.ros.org/rosbridge_suite?distro=kinetic) and will be needed in [Unity 3D](https://unity3d.com/) in the last section (`Importing .urdf to Unity 3D from ROS`) of this tutorial.
 
 ### Installing and Setting up [ROS](http://www.ros.org/) on the [Ubuntu](https://www.ubuntu.com/) VM
@@ -216,10 +216,10 @@ registered capabilities (classes):
 ```
 
 Furthermore the `joint-state-controller` GUI containing sliders for each joint appears.<br />
-![roslaunch urdf_exporter](/img/joint_state_controller.png)<br />
+![roslaunch urdf_exporter](img/joint_state_controller.PNG)<br />
 * In [Unity 3D](https://unity3d.com/) go to `ROSbridge` > `Import URDF Assets...` and a dialog box appears
 * Change the address to the IP address of `enp0s8` mentioned earlier in this tutorial (in the section `Setting up the network`) and the port to `9090` as displayed in the `roslaunch` terminal. `ws://xxx.xxx.xxx.xxx:9090`<br />
-![UrdfImporter](/img/URDFImporter.png)<br />
+![UrdfImporter](img/URDFImporter.PNG)<br />
 * Clicking the button `Read Robot Description` initiates the import and leads to the following output in the `roslaunch` terminal
 
 ```
@@ -258,9 +258,9 @@ Furthermore the `joint-state-controller` GUI containing sliders for each joint a
 O] [1506521487.705067591]: get_file request: package://nextage_description/urdf/meshes/RARM_JOINT5_Link_mesh.dae
 ```
 * Another dialog box appears<br />
-![URDF Assets imported](img/URDF Assets imported.png)<br />
+![URDF Assets imported](img/URDFAssetsImported.PNG)<br />
 * Clicking `Yes` leads to a creation of a GameObject in the scene with all the joints mapped to the joints in the URDF as published in the `/joint_states` topic.<br />
-![Robot in Unity](img/Robot in Unity.png)<br />
+![Robot in Unity](img/RobotUnity.PNG)<br />
 * When the `Play` button in pressed, the ROS terminal will show that a client has connected:
 ```
 [INFO] [1503941527.383088]: Client connected.  1 clients total.
