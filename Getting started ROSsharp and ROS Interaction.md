@@ -1,18 +1,18 @@
 # Getting Started: [ROS#](https://github.com/siemens/ros-sharp) and [ROS](http://www.ros.org/) interaction to import [URDF](http://wiki.ros.org/urdf)
 
-In this getting started tutorial we show you all the required steps to set up your environment in order to use [ROS#](https://github.com/siemens/ros-sharp) with [ROS](http://www.ros.org/) to import [URDF](http://wiki.ros.org/urdf) into a [Unity 3D](https://unity3d.com/) project.
+In this getting started tutorial we show you all the required steps to set up your environment in order to use [ROS#](https://github.com/siemens/ros-sharp) with [ROS](http://www.ros.org/) to import [URDF](http://wiki.ros.org/urdf) into a [Unity3D](https://unity3d.com/) project.
 
-Therefor, we use a Windows host machine, install [Unity 3D](https://unity3d.com/) and [Oracle VM VirtualBox](https://www.virtualbox.org/) on it, set up [Ubuntu](https://www.ubuntu.com/) on a virtual machine and install and set up the [ROS](http://www.ros.org/) environment and required packages.
+Therefor, we use a Windows host machine, install [Unity3D](https://unity3d.com/) and [Oracle VM VirtualBox](https://www.virtualbox.org/) on it, set up Ubuntu on a virtual machine and install and set up the [ROS](http://www.ros.org/) environment and required packages.
 
 ## Setting up Windows
-### Installing and Setting up [Unity 3D](https://unity3d.com/)
-#### Installing [Unity 3D](https://unity3d.com/)
-* [Download](https://store.unity.com/) and install [Unity 3D](https://unity3d.com/)
-* Start [Unity 3D](https://unity3d.com/) and sign in or create an account to check the licence (just follow the instructions on the screen)
-* Now [Unity 3D](https://unity3d.com/) is ready to use
+### Installing and Setting up [Unity3D](https://unity3d.com/)
+#### Installing [Unity3D](https://unity3d.com/)
+* [Download](https://store.unity.com/) and install [Unity3D](https://unity3d.com/)
+* Start [Unity3D](https://unity3d.com/) and sign in or create an account to check the licence (just follow the instructions on the screen)
+* Now [Unity3D](https://unity3d.com/) is ready to use
 
-#### Setting up [Unity 3D](https://unity3d.com/)
-* Start [Unity 3D](https://unity3d.com/) and create a new project
+#### Setting up [Unity3D](https://unity3d.com/)
+* Start [Unity3D](https://unity3d.com/) and create a new project
 * If not present already, create the following folders in the `/PATH_TO_YOUR_UNITY_PROJECT/Assets` folder and include the following files or DLLs:
  * In the folder `Assets/Plugins`:
    * `RosBridgeClient.dll` from [ros-sharp/DLLs](https://github.com/siemens/ros-sharp/blob/master/DLLs/RosBridgeClient.dll)
@@ -35,7 +35,7 @@ Therefor, we use a Windows host machine, install [Unity 3D](https://unity3d.com/
    * `UrdfImporterEditorWindow.cs`
    * `UrdfMeshImporter.cs`
 
-Now your setup is complete and [ROSBridgeClient](https://github.com/siemens/ros-sharp/tree/master/ROSbridgeClient) and [URDF#](https://github.com/siemens/ros-sharp/tree/master/URDFsharp) are included in your [Unity 3D](https://unity3d.com/) project.
+Now your setup is complete and [ROSBridgeClient](https://github.com/siemens/ros-sharp/tree/master/ROSbridgeClient) and [URDF#](https://github.com/siemens/ros-sharp/tree/master/URDFsharp) are included in your [Unity3D](https://unity3d.com/) project.
 Once the plugins have been loaded, the following new menu items will show up:
 * `ROSbridge > Export URDF Unity Asset Package`
 * `ROSbridge > Import URDF Assets...`<br />
@@ -43,26 +43,26 @@ Once the plugins have been loaded, the following new menu items will show up:
 * `GameObject > 3D Object > URDF Model`<br />
 ![URDF# in Unity](img/UnityURDFModel.png)<br />
 
-### Installing and Setting up [Ubuntu](https://www.ubuntu.com/) on [Oracle VM VirtualBox](https://www.virtualbox.org/)
+### Installing and Setting up Ubuntu on [Oracle VM VirtualBox](https://www.virtualbox.org/)
 * follow [this tutorial](https://linus.nci.nih.gov/bdge/installUbuntu.html)
 
 #### Setting up the network
-As the [ROSBridgeClient](https://github.com/siemens/ros-sharp/tree/master/ROSbridgeClient) should run in [Unity 3D](https://unity3d.com/) on Windows and the [ROSBridgeServer](http://wiki.ros.org/rosbridge_server?distro=kinetic) should run on [Ubuntu](https://www.ubuntu.com/), the following network properties are needed, especially if the computer is behind a company proxy.
+As the [ROSBridgeClient](https://github.com/siemens/ros-sharp/tree/master/ROSbridgeClient) should run in [Unity3D](https://unity3d.com/) on Windows and the [ROSBridgeServer](http://wiki.ros.org/rosbridge_server?distro=kinetic) should run on Ubuntu, the following network properties are needed, especially if the computer is behind a company proxy.
 
-In the settings of the [Ubuntu](https://www.ubuntu.com/) VM add two new network adapters.
+In the settings of the Ubuntu VM add two new network adapters.
  * Host-only Adapter<br />
  ![Host-only Adapter](img/HostOnly.PNG)<br />
  * Network Bridge<br />
  ![Network Bridge](img/NetworkBridge.PNG)<br />
 In both set the Promiscuous mode to `allow for all VMs`
 
-When checking the network configuration in [Ubuntu](https://www.ubuntu.com/) using the command<br />
+When checking the network configuration in Ubuntu using the command<br />
 `$ ifconfg`<br />
 the output should be similiar to the following:<br />
 ![ifconfig](img/ifconfig.PNG)<br />
-The highlighted IP address is the IP address of the [ROSbridge WebSocket](http://wiki.ros.org/rosbridge_suite?distro=kinetic) and will be needed in [Unity 3D](https://unity3d.com/) in the last section (`Importing .urdf to Unity 3D from ROS`) of this tutorial.
+The highlighted IP address is the IP address of the [ROSbridge WebSocket](http://wiki.ros.org/rosbridge_suite?distro=kinetic) and will be needed in [Unity3D](https://unity3d.com/) in the last section (`Importing .urdf to Unity 3D from ROS`) of this tutorial.
 
-### Installing and Setting up [ROS](http://www.ros.org/) on the [Ubuntu](https://www.ubuntu.com/) VM
+### Installing and Setting up [ROS](http://www.ros.org/) on the Ubuntu VM
 * follow [this tutorial](http://wiki.ros.org/kinetic/Installation/Ubuntu) to install [ROS](http://www.ros.org/) Kinetic
 * follow [this tutorial](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) to install and configure the  [ROS](http://www.ros.org/) environment
 
@@ -74,7 +74,7 @@ git clone https://github.com/RobotWebTools/rosbridge_suite.git
 * Place the [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) package in the `src` folder of your catkin workspace
 * Build by running `$ catkin_make` from the root folder of your catkin workspace
 
-In order to import URDF from [ROS](http://www.ros.org/) to [Unity 3D](https://unity3d.com/) a running ROS instance publishing the `.urdf` as `robot_description` parameter on the parameter server is required.
+In order to import URDF from [ROS](http://www.ros.org/) to [Unity3D](https://unity3d.com/) a running ROS instance publishing the `.urdf` as `robot_description` parameter on the parameter server is required.
 <blockquote>
 <p><strong>Note:</strong>
 In principle, any robot can be used, but only `.dae` mesh files are supported currently. Other formats (such as `.stl`) will be supported in the future.
@@ -94,8 +94,8 @@ In the simplest scenario the `.urdf` as `robot_description` parameter and the `r
 <launch>
 	<arg name="gui" default="true"/>
 
-	<param name="robot/name" value="huboplus"/>
-	<param name="robot_description" textfile="$(find hubo_description)/urdf/huboplus.urdf"/>
+	<param name="robot/name" value="NextageOpen"/>
+	<param name="robot_description" textfile="$(find nextage_description)/urdf/NextageOpen.urdf"/>
 	<param name="use_gui" value="$(arg gui)"/>
 
 	<node name="joint_state_publisher" pkg="joint_state_publisher" type="joint_state_publisher"/>
@@ -115,7 +115,7 @@ Let us take a look at each line in detail.
 ```
 ...defines an argument that controls whether or not the `joint-state-controller` displays a GUI that consists of sliders to specify the position of each joint.
 ```
-<param name="robot/name" value="huboplus"/>
+<param name="robot/name" value="NextageOpen"/>
 ```
 ...defines a parameter on the parameter server that specifies the name of the robot.
 ```
@@ -139,9 +139,9 @@ Let us take a look at each line in detail.
 ...launches the [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) node that runs a service that accepts file name requests that start with `package://` and are of type `.dae`, and responds with the contents of the file. See the [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) repository for more details.
 * Place this `.launch` file for example in `/YOUR_CATKIN_WORKSPACE/src/file_server/launch` as `urdf_exporter.launch`
 
-## Importing `.urdf` to [Unity 3D](https://unity3d.com/) from [ROS](http://www.ros.org/)
+## Importing `.urdf` to [Unity3D](https://unity3d.com/) from [ROS](http://www.ros.org/)
 Now lets test the functionality.
-* in [Ubuntu](https://www.ubuntu.com/) launch the `.launch` file explained above
+* in Ubuntu launch the `.launch` file explained above
 ```
 $ roslaunch file_server urdf_exporter.launch
 ```
@@ -217,7 +217,7 @@ registered capabilities (classes):
 
 Furthermore the `joint-state-controller` GUI containing sliders for each joint appears.<br />
 ![roslaunch urdf_exporter](img/joint_state_controller.PNG)<br />
-* In [Unity 3D](https://unity3d.com/) go to `ROSbridge` > `Import URDF Assets...` and a dialog box appears
+* In [Unity3D](https://unity3d.com/) go to `ROSbridge` > `Import URDF Assets...` and a dialog box appears
 * Change the address to the IP address of `enp0s8` mentioned earlier in this tutorial (in the section `Setting up the network`) and the port to `9090` as displayed in the `roslaunch` terminal. `ws://xxx.xxx.xxx.xxx:9090`<br />
 ![UrdfImporter](img/URDFImporter.PNG)<br />
 * Clicking the button `Read Robot Description` initiates the import and leads to the following output in the `roslaunch` terminal
@@ -266,4 +266,8 @@ O] [1506521487.705067591]: get_file request: package://nextage_description/urdf/
 [INFO] [1503941527.383088]: Client connected.  1 clients total.
 [INFO] [1503941527.598069]: [Client 1] Subscribed to /joint_states
 ```
-and moving the sliders will move the robot in [Unity 3D](https://unity3d.com/).
+and moving the sliders will move the robot in [Unity3D](https://unity3d.com/).
+
+----
+© Siemens AG, 2017
+Author: Dr. Martin Bischoff (martin.bischoff@siemens.com)
