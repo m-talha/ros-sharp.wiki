@@ -6,7 +6,7 @@ A getting started tutorial on using [`ROS#`](https://github.com/siemens/ros-shar
 
 ## [Getting started: import URDF from a local directory Windows-only Example](Getting-started-import-URDF-from-local-directory)
 
-A getting started tutorial on using [`ROS#`](https://github.com/siemens/ros-sharp) to import URDF from a local directory to [Unity3D](https://unity3d.com/) on Windows.
+A getting started tutorial on using [`ROS#`](https://github.com/siemens/ros-sharp) to import [URDF](http://wiki.ros.org/urdf) from a local directory to [Unity3D](https://unity3d.com/) on Windows.
 
 ## [Using ROS# to import URDF](using-rossharp-to-import-urdf-from-ros)
 

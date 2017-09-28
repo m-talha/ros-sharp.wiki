@@ -1,8 +1,8 @@
 # Getting Started: [ROS#](https://github.com/siemens/ros-sharp) and [ROS](http://www.ros.org/) interaction to import [URDF](http://wiki.ros.org/urdf)
 
-In this getting started tutorial we show you all the required steps to set up your environment in order to use [ROS#](https://github.com/siemens/ros-sharp) with [ROS](http://www.ros.org/) to import [URDF](http://wiki.ros.org/urdf) into a [Unity3D](https://unity3d.com/) project.
-
-Therefor, we use a Windows host machine, install [Unity3D](https://unity3d.com/) and [Oracle VM VirtualBox](https://www.virtualbox.org/) on it, set up Ubuntu on a virtual machine and install and set up the [ROS](http://www.ros.org/) environment and required packages.
+In this getting started tutorial we show you all the required steps to set up your environment in order to use [ROS#](https://github.com/siemens/ros-sharp) with [ROS](http://www.ros.org/) to import [URDF](http://wiki.ros.org/urdf) into a [Unity3D](https://unity3d.com/) project.<br />
+Therefor, we use a Windows host machine, install [Unity3D](https://unity3d.com/) and [Oracle VM VirtualBox](https://www.virtualbox.org/) on it, set up Ubuntu on a virtual machine and install and set up the [ROS](http://www.ros.org/) environment and required packages.<br />
+Finally, the [URDF](http://wiki.ros.org/urdf) of an example robot is imported for illustrative purposes.
 
 ## Setting up Windows
 ### Installing and Setting up [Unity3D](https://unity3d.com/)
@@ -24,6 +24,7 @@ Therefor, we use a Windows host machine, install [Unity3D](https://unity3d.com/)
    * `JointStateSubscriber.cs`
    * `KinematicPatcher.cs`
    * `RosConnector.cs`
+   * `SpotLightManager.cs`
    * `SpotLightPatcher.cs`
    * `StringExtensions.cs`
    * `TransformExtensions.cs`
@@ -80,8 +81,8 @@ In order to import URDF from [ROS](http://www.ros.org/) to [Unity3D](https://uni
 In principle, any robot can be used, but only `.dae` mesh files are supported currently. Other formats (such as `.stl`) will be supported in the future.
 </blockquote>
 
-In this tutorial the robot `NextageOpen` is used as an example.
-*  Clone the `rtmros_nextage` package into the `src` folder of your catkin workspace to get the `NextageOpen` sources
+In this tutorial the robot [NextageOpen](http://nextage.kawada.jp/en/open/) is used as an example.
+*  Clone the `rtmros_nextage` repository into the `src` folder of your catkin workspace to get the [NextageOpen](http://nextage.kawada.jp/en/open/) sources
 ```
 git clone https://github.com/tork-a/rtmros_nextage
 ```
@@ -139,7 +140,7 @@ Let us take a look at each line in detail.
 ...launches the [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) node that runs a service that accepts file name requests that start with `package://` and are of type `.dae`, and responds with the contents of the file. See the [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) repository for more details.
 * Place this `.launch` file for example in `/YOUR_CATKIN_WORKSPACE/src/file_server/launch` as `urdf_exporter.launch`
 
-## Importing `.urdf` to [Unity3D](https://unity3d.com/) from [ROS](http://www.ros.org/)
+## Importing [URDF](http://wiki.ros.org/urdf) to [Unity3D](https://unity3d.com/) from [ROS](http://www.ros.org/)
 Now lets test the functionality.
 * in Ubuntu launch the `.launch` file explained above
 ```
