@@ -55,7 +55,7 @@ Now lets test the functionality.
 ![Robot in Unity3D](img/RobotUnity2.PNG)
 
 ## Moving the robot in [Unity3D](https://unity3d.com/)
-To move the imported robot, two additional scripts (from [here](https://github.com/siemens/ros-sharp/tree/master/Example)) are required.
+To move the imported robot, two additional scripts (from [here](https://github.com/siemens/ros-sharp/tree/master/Example/GettingStarted1)) are required.
 Add the following scripts to your `Assets/Scripts` folder:
 * `JointAxisInput.cs`
 * `JointControl.cs`
