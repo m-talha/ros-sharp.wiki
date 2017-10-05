@@ -11,37 +11,20 @@ Finally, the [URDF](http://wiki.ros.org/urdf) of an example robot is imported fo
  * Now [Unity3D](https://unity3d.com/) is ready to use<br />
 
 ### Setting up [Unity3D](https://unity3d.com/)
- * Start [Unity3D](https://unity3d.com/) and create a new project
- * If not present already, create the following folders in the `/PATH_TO_YOUR_UNITY_PROJECT/Assets` folder and include the following files or DLLs:
-  * In the folder `Assets/Plugins`:
-    * `RosBridgeClient.dll` from [ros-sharp/DLLs](https://github.com/siemens/ros-sharp/blob/master/DLLs/RosBridgeClient.dll)
-    * `Newtonsoft.Json.dll` [Download here](http://www.newtonsoft.com/json)
-    * `websocket-sharp.dll` [Download here](https://github.com/sta/websocket-sharp)
-  * In the folder `Assets/Urdf/URDFImporter`: all from [ros-sharp/URDFsharp/URDFImporter](https://github.com/siemens/ros-sharp/tree/master/URDFsharp/URDFImporter)
-    * `JointStateManager.cs`
-    * `JointStatePatcher.cs`
-    * `JointStateSubscriber.cs`
-    * `KinematicPatcher.cs`
-    * `RosConnector.cs`
-    * `SpotLightManager.cs`
-    * `SpotLightPatcher.cs`
-    * `StringExtensions.cs`
-    * `TransformExtensions.cs`
-    * `Urdf.cs`
-    * `XAttributeExtensions.cs`
-  * In the folder `Assets/Urdf/URDFImporterEditor`: all from [ros-sharp/URDFsharp/URDFImporterEditor](https://github.com/siemens/ros-sharp/tree/master/URDFsharp/URDFImporterEditor)
-    * `ExportUrdfAssetPackage.cs`
-    * `UrdfGeneratorEditorWindow.cs`
-    * `UrdfImporterEditorWindow.cs`
-    * `UrdfMeshImporter.cs`
+* Start [Unity3D](https://unity3d.com/) and create a new project
+* Go to `Assets` > `Import Package` > `Custom Package...` and select `UrdfImporter.unitypackage` from [ros-sharp/UrdfImporter/UrdfSharpUnity3D](https://github.com/siemens/ros-sharp/tree/master/UrdfImporter/UrdfSharpUnity3D)
+* Select all sources and press `Import`
+* If not present already, create the following folders in the `/PATH_TO_YOUR_UNITY_PROJECT/Assets` folder and include the following files or DLLs in the folder `Assets/Plugins`:
+ * `Newtonsoft.Json.dll` [Download here](http://www.newtonsoft.com/json)
+ * `websocket-sharp.dll` [Download here](https://github.com/sta/websocket-sharp)
 
- Now your setup is complete and [ROSBridgeClient](https://github.com/siemens/ros-sharp/tree/master/ROSbridgeClient) and [URDF#](https://github.com/siemens/ros-sharp/tree/master/URDFsharp) are included in your [Unity3D](https://unity3d.com/) project.
- Once the plugins have been loaded, the following new menu items will show up:
- * `ROSbridge > Export URDF Unity Asset Package`
- * `ROSbridge > Import URDF Assets...`<br />
- ![ROSbridge in Unity](img/UnityROSbridge.png)<br />
- * `GameObject > 3D Object > URDF Model`<br />
- ![URDF# in Unity](img/UnityURDFModel.png)<br />
+Now your setup is complete and [RosBridgeClient](https://github.com/siemens/ros-sharp/tree/master/RosBridgeClient) and [URDF#](https://github.com/siemens/ros-sharp/tree/master/UrdfImporter/UrdfSharp) are included in your [Unity3D](https://unity3d.com/) project.
+Once the plugins have been loaded, the following new menu items will show up:
+* `ROSbridge` > `Export URDF Unity Asset Package`
+* `ROSbridge` > `Import URDF Assets...`<br />
+![ROSbridge in Unity](img/UnityROSbridge.png)<br />
+* `GameObject` > `3D Object` > `URDF Model`<br />
+![URDF# in Unity](img/UnityURDFModel.png)<br />
 
 Now the [URDF](http://wiki.ros.org/urdf) of the robot is needed. The [URDF](http://wiki.ros.org/urdf) is usually contained in the `description` package of the robot.<br />
 In this example the [NextageOpen](http://nextage.kawada.jp/en/open/) robot is used.
@@ -63,7 +46,7 @@ Unfortunately the structure and location of the .urdf varies from robot to robot
 When taking the [NextageOpen](http://nextage.kawada.jp/en/open/) robot as an example, it can be seen that the [URDF](http://wiki.ros.org/urdf) (`NextageOpen.urdf`) is located in:<br /> `/PATH_TO_YOUR_UNITY_PROJECT/Assets/Urdf/rtmros_nextage/nextage_description/urdf`<br />
 Consequently, this [URDF](http://wiki.ros.org/urdf) has to be cut and inserted to this folder<br />
 `/PATH_TO_YOUR_UNITY_PROJECT/Assets/Urdf/rtmros_nextage`<br />
-Otherwise, [URDF#](https://github.com/siemens/ros-sharp/tree/master/URDFsharp) won't find the [URDF](http://wiki.ros.org/urdf), won't be able to import the [URDF](http://wiki.ros.org/urdf) to [Unity3D](https://unity3d.com/) and there will be errors.
+Otherwise, [URDF#](https://github.com/siemens/ros-sharp/tree/master/UrdfImporter/UrdfSharp) won't find the [URDF](http://wiki.ros.org/urdf), won't be able to import the [URDF](http://wiki.ros.org/urdf) to [Unity3D](https://unity3d.com/) and there will be errors.
 
 ## Importing [URDF](http://wiki.ros.org/urdf) to [Unity3D](https://unity3d.com/) from a local directory
 Now lets test the functionality.
