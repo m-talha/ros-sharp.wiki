@@ -30,7 +30,7 @@ Once the plugins have been loaded, the following new menu items will show up:
 ### Installing and Setting up Ubuntu on [Oracle VM VirtualBox](https://www.virtualbox.org/)
 * follow [this tutorial](https://linus.nci.nih.gov/bdge/installUbuntu.html)
 
-#### Setting up the network
+#### Setting up the Ethernet Connection between Windows and Ubuntu on the VM:
 As the [RosBridgeClient](https://github.com/siemens/ros-sharp/tree/master/RosBridgeClient) should run in [Unity3D](https://unity3d.com/) on Windows and the [ROSBridge Server](http://wiki.ros.org/rosbridge_server?distro=kinetic) should run on Ubuntu, the following network properties are needed, especially if the computer is behind a company proxy.
 
 In the settings of the Ubuntu VM add two new network adapters.
@@ -40,11 +40,8 @@ In the settings of the Ubuntu VM add two new network adapters.
  ![Network Bridge](img/NetworkBridge.PNG)<br />
 In both set the Promiscuous mode to `allow for all VMs`
 
-When checking the network configuration in Ubuntu using the command<br />
-`$ ifconfg`<br />
-the output should be similiar to the following:<br />
-![ifconfig](img/ifconfig.PNG)<br />
-The highlighted IP address is the IP address of the [ROSBridge WebSocket](http://wiki.ros.org/rosbridge_suite?distro=kinetic) and will be needed in [Unity3D](https://unity3d.com/) in the last section (`Importing .urdf to Unity 3D from ROS`) of this tutorial.
+Type `$ ifconfg` to check the network configuration in Ubuntuto verify your Ethernet connection to the Windows OS.
+The IP adress of the Ubuntu system will be used by [rosbridge_suite](http://wiki.ros.org/rosbridge_suite?distro=kinetic) and RorsBridge Client further below.
 
 ### Installing and Setting up [ROS](http://www.ros.org/) on the Ubuntu VM
 * follow [this tutorial](http://wiki.ros.org/kinetic/Installation/Ubuntu) to install [ROS](http://www.ros.org/) Kinetic
