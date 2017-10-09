@@ -82,4 +82,4 @@ It is possible to move more than one joint at a time. Therefor, drag and drop th
 
 ----
 © Siemens AG, 2017
-Author: Dr. Martin Bischoff (martin.bischoff@siemens.com)
+Author: Verena Röhrl (verena.roehrl@siemens.com)

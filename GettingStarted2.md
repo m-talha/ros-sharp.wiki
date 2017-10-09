@@ -37,11 +37,11 @@ In the settings of the Ubuntu VM add two new network adapters.
  * Host-only Adapter<br />
  ![Host-only Adapter](img/HostOnly.PNG)<br />
  * Network Bridge<br />
- ![Network Bridge](img/NetworkBridge.PNG)<br />
-In both set the Promiscuous mode to `allow for all VMs`
+ ![Bridged Adapter](img/BridgedAdapter.PNG)<br />
+In both set the Promiscuous mode to `allow VMs` and set the `Cable Connected` tag.
 
-Type `$ ifconfg` to check the network configuration in Ubuntuto verify your Ethernet connection to the Windows OS.
-The IP adress of the Ubuntu system will be used by [rosbridge_suite](http://wiki.ros.org/rosbridge_suite?distro=kinetic) and RorsBridge Client further below.
+In Ubuntu type `$ ifconfig` to check the network configuration and to verify your Ethernet connection to the Windows OS.
+The IP address (`enp0s8`) of the Ubuntu system will be used by [rosbridge_suite](http://wiki.ros.org/rosbridge_suite?distro=kinetic) and [RosBridgeClient](https://github.com/siemens/ros-sharp/tree/master/RosBridgeClient) further below.
 
 ### Installing and Setting up [ROS](http://www.ros.org/) on the Ubuntu VM
 * follow [this tutorial](http://wiki.ros.org/kinetic/Installation/Ubuntu) to install [ROS](http://www.ros.org/) Kinetic
@@ -251,4 +251,4 @@ and moving the sliders will move the robot in [Unity3D](https://unity3d.com/).
 
 ----
 © Siemens AG, 2017
-Author: Dr. Martin Bischoff (martin.bischoff@siemens.com)
+Author: Verena Röhrl (verena.roehrl@siemens.com)
