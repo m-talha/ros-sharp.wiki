@@ -3,14 +3,15 @@
 We use the following Asset Folder structure for organizing ROS# Assets in Unity3D:
 
 * `RosSharp`
-    * `MeshImport`: Scripts for proper import of meshes (.dae and .stl files) to Unity3D  
-    * `UrdfImport`: UrdfImporter-specific Extensions for Unity3D 
-    * `Plugins`: dlls
-    * `Scripts`: additional Scripts required by RosSharp
-    * `ModelPatchers`: Automatic Patchers used in Unity Editor on imported URDF Models for typical Unity3D integration tasks
-    * `RosCommunication`: Scripts for typical runtime communication between ROS and Unity3D GameObjects
+    * `Editor`: all Editor-specific assets which are excluded from builds at runtime.
+        * `MeshImporter`: Scripts for proper import of meshes (.dae and .stl files) to Unity3D  
+        * `UrdfImporter`: UrdfImporter-specific Extensions for Unity3D 
+        * `UrdfPatcher`: Automatic Patchers used in Unity Editor on imported URDF Models for typical Unity3D integration tasks
 
-`Editor` subfolders are used for all Editor-specific assets which are excluded from builds at runtime.
+    * `Plugins`: dlls
+    * `Scripts`: all Scripts and Assets required for runtime functionality in builds
+
+`Editor` 
 
 ----
 © Siemens AG, 2017
