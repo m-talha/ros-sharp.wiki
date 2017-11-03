@@ -48,10 +48,11 @@ The IP address (`enp0s8`) of the Ubuntu system will be used by [rosbridge_suite]
 * follow [this tutorial](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) to install and configure the  [ROS](http://www.ros.org/) environment
 
 #### [ROS](http://www.ros.org/) setup hints
-* Clone the `rosbridge-suite` into the `src` folder of your catkin workspace
+* Install `rosbridge-suite` via
 ```
-git clone https://github.com/RobotWebTools/rosbridge_suite.git
+sudo apt-get install ros-kinetic-rosbridge-server
 ```
+See http://wiki.ros.org/rosbridge_suite for further info.
 * Place the [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) package in the `src` folder of your catkin workspace
 * Build by running `$ catkin_make` from the root folder of your catkin workspace
 
