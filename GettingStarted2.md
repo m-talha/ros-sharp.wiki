@@ -1,8 +1,8 @@
-# Getting Started 2: [ROS#](https://github.com/siemens/ros-sharp) and [ROS](http://www.ros.org/) interaction to import [URDF](http://wiki.ros.org/urdf)
+# Getting Started 2: [ROS#](https://github.com/siemens/ros-sharp) and [ROS](http://www.ros.org/) interaction to import [URDF](http://wiki.ros.org/urdf) and to move the robot using a Joint State Subscriber
 
-In this getting started tutorial we show you all the required steps to set up your environment in order to use [ROS#](https://github.com/siemens/ros-sharp) with [ROS](http://www.ros.org/) to import [URDF](http://wiki.ros.org/urdf) into a [Unity3D](https://unity3d.com/) project.<br />
+In this getting started tutorial we show you all the required steps to set up your environment to use [ROS#](https://github.com/siemens/ros-sharp) with [ROS](http://www.ros.org/) to import [URDF](http://wiki.ros.org/urdf) into a [Unity3D](https://unity3d.com/) project.<br />
 Therefor, we use a Windows host machine, install [Unity3D](https://unity3d.com/) and [Oracle VM VirtualBox](https://www.virtualbox.org/) on it, set up Ubuntu on a virtual machine and install and set up the [ROS](http://www.ros.org/) environment and required packages.<br />
-Finally, the [URDF](http://wiki.ros.org/urdf) of an example robot is imported for illustrative purposes.
+Finally, the [URDF](http://wiki.ros.org/urdf) of an example robot is imported and moved for illustrative purposes.
 
 ## Setting up Windows
 ### Installing and Setting up [Unity3D](https://unity3d.com/)
@@ -13,19 +13,18 @@ Finally, the [URDF](http://wiki.ros.org/urdf) of an example robot is imported fo
 
 #### Setting up [Unity3D](https://unity3d.com/)
 * Start [Unity3D](https://unity3d.com/) and create a new project
-* Go to `Assets` > `Import Package` > `Custom Package...` and select `UrdfImporter.unitypackage` from [ros-sharp/UrdfImporter/UrdfSharpUnity3D](https://github.com/siemens/ros-sharp/tree/master/UrdfImporter/UrdfSharpUnity3D)
+To keep the setup as simple as possible an [Unity3D](https://unity3d.com/) package including full functionality is provided. This can be easily loaded to your [Unity3D](https://unity3d.com/) project.
+* Go to `Assets` > `Import Package` > `Custom Package...` and select `RosSharp.unitypackage` from [ros-sharp/Release](https://github.com/siemens/ros-sharp/tree/master/Release)
 * Select all sources and press `Import`
-* If not present already, create the following folders in the `/PATH_TO_YOUR_UNITY_PROJECT/Assets` folder and include the following files or DLLs in the folder `Assets/Plugins`:
- * `Newtonsoft.Json.dll` [Download here](http://www.newtonsoft.com/json)
- * `websocket-sharp.dll` [Download here](https://github.com/sta/websocket-sharp)
 
 Now your setup is complete and [RosBridgeClient](https://github.com/siemens/ros-sharp/tree/master/RosBridgeClient) and [URDF#](https://github.com/siemens/ros-sharp/tree/master/UrdfImporter/UrdfSharp) are included in your [Unity3D](https://unity3d.com/) project.
 Once the plugins have been loaded, the following new menu items will show up:
-* `ROSbridge` > `Export URDF Unity Asset Package`
-* `ROSbridge` > `Import URDF Assets...`<br />
+* `ROSBridgeClient` > `Import URDF Assets...`<br />
 ![ROSbridge in Unity](img/UnityROSbridge.png)<br />
 * `GameObject` > `3D Object` > `URDF Model`<br />
 ![URDF# in Unity](img/UnityURDFModel.png)<br />
+Furthermore various scripts and GameObjects are now contained in the `Assets` folder. These accomplish different functionalities explained in the different Getting Started tutorials.<br />
+![Assets folder in Unity](img/UnityAssets.PNG)<br />
 
 ### Installing and Setting up Ubuntu on [Oracle VM VirtualBox](https://www.virtualbox.org/)
 * follow [this tutorial](https://linus.nci.nih.gov/bdge/installUbuntu.html)
@@ -57,10 +56,6 @@ See http://wiki.ros.org/rosbridge_suite for further info.
 * Build by running `$ catkin_make` from the root folder of your catkin workspace
 
 In order to import URDF from [ROS](http://www.ros.org/) to [Unity3D](https://unity3d.com/) a running ROS instance publishing the `.urdf` as `robot_description` parameter on the parameter server is required.
-<blockquote>
-<p><strong>Note:</strong>
-In principle, any robot can be used, but only .dae mesh files are supported currently. Other formats (such as .stl) will be supported in the future.
-</blockquote>
 
 In this tutorial the robot [NextageOpen](http://nextage.kawada.jp/en/open/) is used as an example.
 *  Clone the `rtmros_nextage` repository into the `src` folder of your catkin workspace to get the [NextageOpen](http://nextage.kawada.jp/en/open/) sources
@@ -71,7 +66,7 @@ git clone https://github.com/tork-a/rtmros_nextage
 In the folder `rtmros_nextage/nextage_description/urdf` you can find the `.urdf` file of the robot `NextageOpen.urdf`. Furthermore, the meshes are contained in the folder `rtmros_nextage/nextage_description/urdf/meshes` .
 
 In the simplest scenario the `.urdf` as `robot_description` parameter and the `robot/name` parameter have to be published to the parameter server and the `rosbridge_websocket` server and [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) are needed to set up the connection to Unity.
-* This is accomplished by the following `.launch` file:
+* This is accomplished by the `getting_started2.launch` file contained in `/PATH_TO_YOUR_CATKIN_WORKSPACE/src/file_server/launch`:
 ```
 <launch>
 	<arg name="gui" default="true"/>
@@ -119,18 +114,17 @@ Let us take a look at each line in detail.
 <node name="file_server" pkg="file_server" type="file_server" output="screen"/>
 ```
 ...launches the [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) node that runs a service that accepts file name requests that start with `package://` and are of type `.dae`, and responds with the contents of the file. See the [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) repository for more details.
-* Place this `.launch` file for example in `/YOUR_CATKIN_WORKSPACE/src/file_server/launch` as `urdf_exporter.launch`
 
 ## Importing [URDF](http://wiki.ros.org/urdf) to [Unity3D](https://unity3d.com/) from [ROS](http://www.ros.org/)
 Now lets test the functionality.
 * in Ubuntu launch the `.launch` file explained above
 ```
-$ roslaunch file_server urdf_exporter.launch
+$ roslaunch file_server getting_started2.launch
 ```
 You should get an output similar to the following:
 
 ```
-verena@verena-VirtualBox:~$ roslaunch file_server file_server.launch
+verena@verena-VirtualBox:~$ roslaunch file_server getting_started2.launch
 ... logging to /home/verena/.ros/log/2ff20c20-a375-11e7-9590-080027a77078/roslaunch-verena-VirtualBox-4869.log
 Checking log directory for disk usage. This may take awhile.
 Press Ctrl-C to interrupt
@@ -199,7 +193,7 @@ registered capabilities (classes):
 
 Furthermore the `joint-state-controller` GUI containing sliders for each joint appears.<br />
 ![roslaunch urdf_exporter](img/joint_state_controller.PNG)<br />
-* In [Unity3D](https://unity3d.com/) go to `ROSbridge` > `Import URDF Assets...` and a dialog box appears
+* In [Unity3D](https://unity3d.com/) go to `RosBridgeClient` > `Import URDF Assets...` and a dialog box appears
 * Change the address to the IP address of `enp0s8` mentioned earlier in this tutorial (in the section `Setting up the network`) and the port to `9090` as displayed in the `roslaunch` terminal. `ws://xxx.xxx.xxx.xxx:9090`<br />
 ![UrdfImporter](img/URDFImporter.PNG)<br />
 * Clicking the button `Read Robot Description` initiates the import and leads to the following output in the `roslaunch` terminal
@@ -241,14 +235,36 @@ O] [1506521487.705067591]: get_file request: package://nextage_description/urdf/
 ```
 * Another dialog box appears<br />
 ![URDF Assets imported](img/URDFAssetsImported.PNG)<br />
-* Clicking `Yes` leads to a creation of a GameObject in the scene with all the joints mapped to the joints in the URDF as published in the `/joint_states` topic.<br />
+* Clicking `Yes` leads to a creation of a GameObject in the scene<br />
 ![Robot in Unity](img/RobotUnity.PNG)<br />
+
+## Moving the robot using [ROS](http://www.ros.org/) `joint_state_publisher`
+Now we want to move the robot in [Unity3D](https://unity3d.com/) using the sliders of the `joint_state_publisher`.
+Therefor, some additional scripts are needed:
+* `JointStateManager.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/`)
+* `JointStateSubscriber.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/`)
+* `RosConnector.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/`)
+* `JointStatePatcher.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/UrdfPatcher`)
+
+* Drag and drop the scripts `RosConnector.cs` and `JointStateSubscriber.cs` from the Project window to the Hierarchy window to the GameObject `ROSConnector`<br />
+![GameObject ROSConnector](img/ROSConnector.PNG)<br />
+* Drag and drop the script `JointStateManager.cs` from the Project window to the Hierarchy window to the GameObject of the robot [NextageOpen](http://nextage.kawada.jp/en/open/) imported above.
+![JointStateManager](img/JointStateManager.PNG)<br />
+* Drag and drop the script `JointStatePatcher.cs` from the Project window to the Hierarchy window to the GameObject `Patchers`<br />
+* Drag and drop the robot you want to move from the Hierarchy window to the input `Urdf Model` in the Inspector Window of the GameObject `Patchers`<br />
+![JointStateManager](img/Patchers.PNG)<br />
+
+Now all required scripts are included and the model is ready to move.
+
+---
+
 * When the `Play` button in pressed, the ROS terminal will show that a client has connected:
 ```
 [INFO] [1503941527.383088]: Client connected.  1 clients total.
 [INFO] [1503941527.598069]: [Client 1] Subscribed to /joint_states
 ```
-and moving the sliders will move the robot in [Unity3D](https://unity3d.com/).
+* In the Inspector window of the GameObject `Patchers` click on `Apply JointStateManagers`. This enables the robot in [Unity3D](https://unity3d.com/) to move.
+* Now moving the sliders of the `joint_state_publisher` in  [ROS](http://www.ros.org/) moves the robot in [Unity3D](https://unity3d.com/)
 
 ----
 © Siemens AG, 2017

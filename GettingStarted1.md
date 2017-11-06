@@ -12,56 +12,41 @@ Finally, the [URDF](http://wiki.ros.org/urdf) of an example robot is imported fo
 
 ### Setting up [Unity3D](https://unity3d.com/)
 * Start [Unity3D](https://unity3d.com/) and create a new project
-* Go to `Assets` > `Import Package` > `Custom Package...` and select `UrdfImporter.unitypackage` from [ros-sharp/UrdfImporter/UrdfSharpUnity3D](https://github.com/siemens/ros-sharp/tree/master/UrdfImporter/UrdfSharpUnity3D)
+To keep the setup as simple as possible an [Unity3D](https://unity3d.com/) package including full functionality is provided. This can be easily loaded to your [Unity3D](https://unity3d.com/) project.
+* Go to `Assets` > `Import Package` > `Custom Package...` and select `RosSharp.unitypackage` from [ros-sharp/Release](https://github.com/siemens/ros-sharp/tree/master/Release)
 * Select all sources and press `Import`
-* If not present already, create the following folders in the `/PATH_TO_YOUR_UNITY_PROJECT/Assets` folder and include the following files or DLLs in the folder `Assets/Plugins`:
- * `Newtonsoft.Json.dll` [Download here](http://www.newtonsoft.com/json)
- * `websocket-sharp.dll` [Download here](https://github.com/sta/websocket-sharp)
 
 Now your setup is complete and [RosBridgeClient](https://github.com/siemens/ros-sharp/tree/master/RosBridgeClient) and [URDF#](https://github.com/siemens/ros-sharp/tree/master/UrdfImporter/UrdfSharp) are included in your [Unity3D](https://unity3d.com/) project.
 Once the plugins have been loaded, the following new menu items will show up:
-* `ROSbridge` > `Export URDF Unity Asset Package`
-* `ROSbridge` > `Import URDF Assets...`<br />
+* `ROSBridgeClient` > `Import URDF Assets...`<br />
 ![ROSbridge in Unity](img/UnityROSbridge.png)<br />
 * `GameObject` > `3D Object` > `URDF Model`<br />
 ![URDF# in Unity](img/UnityURDFModel.png)<br />
+Furthermore various scripts and GameObjects are now contained in the `Assets` folder. These accomplish different functionalities explained in the different Getting Started tutorials.<br />
+![Assets folder in Unity](img/UnityAssets.PNG)<br />
 
 Now the [URDF](http://wiki.ros.org/urdf) of the robot is needed. The [URDF](http://wiki.ros.org/urdf) is usually contained in the `description` package of the robot.<br />
-In this example the [NextageOpen](http://nextage.kawada.jp/en/open/) robot is used.
-* Go to the folder `/PATH_TO_YOUR_UNITY_PROJECT/Assets/Urdf`
-* clone the `rtmros_nextage` git repository to get the [NextageOpen](http://nextage.kawada.jp/en/open/) sources
-```
-git clone https://github.com/tork-a/rtmros_nextage
-```
-<blockquote>
-<p><strong>Note:</strong>
-In principle, any robot can be used, but only .dae mesh files are supported currently. Other formats (such as .stl) will be supported in the future.
-</blockquote>
+In this example the [NextageOpen](http://nextage.kawada.jp/en/open/) robot is used. The required [URDF](http://wiki.ros.org/urdf) file is already contained in `/PATH_TO_YOUR_UNITY_PROJECT/Assets/Urdf/NextageOpen`.
+
 <blockquote>
 <p><strong>Note:</strong>
 Unfortunately the structure and location of the .urdf varies from robot to robot. To allow URDF# to find the .urdf it has to be located in this path:
 /PATH_TO_YOUR_UNITY_PROJECT/Assets/Urdf/ROBOT_FOLDER
 </blockquote>
 
-When taking the [NextageOpen](http://nextage.kawada.jp/en/open/) robot as an example, it can be seen that the [URDF](http://wiki.ros.org/urdf) (`NextageOpen.urdf`) is located in:<br /> `/PATH_TO_YOUR_UNITY_PROJECT/Assets/Urdf/rtmros_nextage/nextage_description/urdf`<br />
-Consequently, this [URDF](http://wiki.ros.org/urdf) has to be cut and inserted to this folder<br />
-`/PATH_TO_YOUR_UNITY_PROJECT/Assets/Urdf/rtmros_nextage`<br />
-Otherwise, [URDF#](https://github.com/siemens/ros-sharp/tree/master/UrdfImporter/UrdfSharp) won't find the [URDF](http://wiki.ros.org/urdf), won't be able to import the [URDF](http://wiki.ros.org/urdf) to [Unity3D](https://unity3d.com/) and there will be errors.
-
 ## Importing [URDF](http://wiki.ros.org/urdf) to [Unity3D](https://unity3d.com/) from a local directory
 Now lets test the functionality.
-* In [Unity3D](https://unity3d.com/) go to `GameObject` > `3D Object` > `URDF Model` and select the [URDF](http://wiki.ros.org/urdf) file from the folder mentioned above. (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/Urdf/rtmros_nextage`)
+* In [Unity3D](https://unity3d.com/) go to `GameObject` > `3D Object` > `URDF Model` and select the [URDF](http://wiki.ros.org/urdf) file mentioned above. (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/Urdf/NextageOpen/robot_description.urdf`)
 * A GameObject in the scene is created and displayed in [Unity3D](https://unity3d.com/).<br />
 ![Robot in Unity3D](img/RobotUnity2.PNG)
 
 ## Moving the robot in [Unity3D](https://unity3d.com/)
-To move the imported robot, two additional scripts (from [here](https://github.com/siemens/ros-sharp/tree/master/Example/GettingStarted1)) are required.
-Add the following scripts to your `Assets/Scripts` folder:
-* `JointAxisInput.cs`
-* `JointControl.cs`
+To move the imported robot, two additional scripts are required:
+* `JointAxisInput.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/`)
+* `JointControl.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/UrdfPatcher/`)
 
 These scripts can be used for every joint.
-* Drag and drop the two scripts from the Project window to the Hierarchy window to the desired joint (in this example the `HEAD_JOINT0_Link (revolute Joint: HEAD_JOINT0)` is used)
+* Drag and drop the two scripts from the Project window to the Hierarchy window to the desired joint. (In this example the `HEAD_JOINT0_Link (revolute Joint: HEAD_JOINT0)` is used)
 * The Inspector window of this joint looks like this:<br />
 ![Inspector window](img/InspectorWindow.PNG)
 * Insert the `Lower Limit`, `Upper Limit` and `Step` f. e.:
