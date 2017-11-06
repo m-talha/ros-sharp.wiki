@@ -1,4 +1,4 @@
-# Getting Started 3: [ROS#](https://github.com/siemens/ros-sharp) and [ROS](http://www.ros.org/) interaction to import [URDF](http://wiki.ros.org/urdf) and to move the robot using a Odometry Subscriber
+# Getting Started 3: [ROS#](https://github.com/siemens/ros-sharp) and [ROS](http://www.ros.org/) interaction to import [URDF](http://wiki.ros.org/urdf) and to move the robot using an Odometry Subscriber
 
 In this getting started tutorial we show you how to move your [URDF](http://wiki.ros.org/urdf) model imported to [Unity3D](https://unity3d.com/) using [ROS](http://www.ros.org/) (in particular [Gazebo](http://gazebosim.org/))
 Therefor, we use a Windows host machine, install [Unity3D](https://unity3d.com/) and [Oracle VM VirtualBox](https://www.virtualbox.org/) on it, set up Ubuntu on a virtual machine and install and set up the [ROS](http://www.ros.org/) environment and required packages.<br />
@@ -229,7 +229,8 @@ lost sys.stderr
 log file: /home/verena/.ros/log/629e914a-c31c-11e7-b9ef-080027a77078/spawn_turtlebot_model-7*.log
 
 ```
-
+* The [TurtleBot2](http://www.turtlebot.com/turtlebot2/) appears in its default world in [Gazebo](http://gazebosim.org/)
+![Gazebo](img/Gazebo.PNG)<br />
 * In [Unity3D](https://unity3d.com/) go to `RosBridgeClient` > `Import URDF Assets...` and a dialog box appears
 * Change the address to the IP address of `enp0s8` mentioned earlier in this tutorial (in the section `Setting up the network`) and the port to `9090` as displayed in the `roslaunch` terminal. `ws://xxx.xxx.xxx.xxx:9090`<br />
 ![UrdfImporter](img/URDFImporter.PNG)<br />
