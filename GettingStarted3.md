@@ -1,4 +1,4 @@
-# Getting Started 3:[ROS#](https://github.com/siemens/ros-sharp) and [ROS](http://www.ros.org/) interaction to import [URDF](http://wiki.ros.org/urdf) and to move the robot using a Odometry Subscriber
+# Getting Started 3: [ROS#](https://github.com/siemens/ros-sharp) and [ROS](http://www.ros.org/) interaction to import [URDF](http://wiki.ros.org/urdf) and to move the robot using a Odometry Subscriber
 
 In this getting started tutorial we show you how to move your [URDF](http://wiki.ros.org/urdf) model imported to [Unity3D](https://unity3d.com/) using [ROS](http://www.ros.org/) (in particular [Gazebo](http://gazebosim.org/))
 Therefor, we use a Windows host machine, install [Unity3D](https://unity3d.com/) and [Oracle VM VirtualBox](https://www.virtualbox.org/) on it, set up Ubuntu on a virtual machine and install and set up the [ROS](http://www.ros.org/) environment and required packages.<br />
