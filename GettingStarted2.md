@@ -16,6 +16,7 @@ Finally, the [URDF](http://wiki.ros.org/urdf) of an example robot is imported an
 To keep the setup as simple as possible an [Unity3D](https://unity3d.com/) package including full functionality is provided. This can be easily loaded to your [Unity3D](https://unity3d.com/) project.
 * Go to `Assets` > `Import Package` > `Custom Package...` and select `RosSharpGettingStartedTutorials.unitypackage` from [ros-sharp/Release](https://github.com/siemens/ros-sharp/tree/master/Release)
 * Select all sources and press `Import`
+* Select the `DefaultScene` by clicking on this file in `/PATH_TO_YOUR_UNITY_PROJECT/Assets/`
 
 Now your setup is complete and [RosBridgeClient](https://github.com/siemens/ros-sharp/tree/master/RosBridgeClient) and [URDF#](https://github.com/siemens/ros-sharp/tree/master/UrdfImporter/UrdfSharp) are included in your [Unity3D](https://unity3d.com/) project.
 Once the plugins have been loaded, the following new menu items will show up:
