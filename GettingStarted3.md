@@ -293,7 +293,7 @@ Therefor, some additional scripts are needed:
 * `RosConnector.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/`)
 * `OdometryPatcher.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/UrdfPatcher`)
 
-* Drag and drop the scripts `RosConnector.cs` and `JointStateSubscriber.cs` from the Project window to the Hierarchy window to the GameObject `ROSConnector`<br />
+* Drag and drop the scripts `RosConnector.cs` and `OdometrySubscriber.cs` from the Project window to the Hierarchy window to the GameObject `ROSConnector`<br />
 ![GameObject ROSConnector](img/ROSConnector2.PNG)<br />
 * Drag and drop the script `OdometryTransformManager.cs` from the Project window to the Hierarchy window to the GameObject of the robot [TurtleBot2](http://www.turtlebot.com/turtlebot2/) imported above.
 ![OdometryTransformManager](img/OdometryTransformManager.PNG)<br />
