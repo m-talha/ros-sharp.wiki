@@ -1,4 +1,4 @@
-![ROS#](img/ROSsharpLogo.jpg "ROS#")
+# [<img src="img/RosSharpLogo.png" width="480" alt ="ROS#"/>](https://github.com/siemens/ros-sharp) #
 
 # Tutorials #
 ## [Getting Started 1: Import URDF from a local directory Windows-only Example](GettingStarted1)
