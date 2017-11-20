@@ -1,4 +1,4 @@
-![ROS#](img/ROSsharpLogo.jpg "ROS#")
+# [<img src="img/RosSharpLogo.png" width="480" alt ="ROS#"/>](https://github.com/siemens/ros-sharp) #
 
 # A) Wiki
 ## [1. Installation and Configuration](1_InstallationAndConfiguration.md)
