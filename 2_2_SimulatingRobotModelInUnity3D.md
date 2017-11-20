@@ -1,7 +1,7 @@
 # 2.2 Simulating a robot model in [Unity3D](https://unity3d.com/)
 **Note:** This tutorial assumes that you have completed the previous tutorials:
-* [1.1 Unity3D on Windows](1_1_Unity3DOnWindows.md)
-* [2.1 Importing URDF on Windows](2_1_ImportingURDFOnWindows.md)
+* [1.1 Unity3D on Windows](1_1_Unity3DOnWindows)
+* [2.1 Importing URDF on Windows](2_1_ImportingURDFOnWindows)
 
 To move the imported robot, two additional scripts are required:
 * `AxisInput.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/`)
@@ -27,9 +27,9 @@ These scripts can be used for every joint.
 It is possible to move more than one joint at a time. Therefor, drag and drop the two scripts to multiple joints and configure the desired input axis.<br />
 ![Moving Robot](img/MovingRobot.PNG)<br />
 
-[&leftarrow; Previous Tutorial: 2.1 Importing URDF on Windows](2_1_ImportingURDFOnWindows.md)<br />
-[&rightarrow; Next Tutorial: 3. Application examples with ROS connection](3_ApplicationExamplesWithROSConnection.md)<br />
-[:house:](Home.md)
+[&leftarrow; Previous Tutorial: 2.1 Importing URDF on Windows](2_1_ImportingURDFOnWindows)<br />
+[&rightarrow; Next Tutorial: 3. Application examples with ROS connection](3_ApplicationExamplesWithROSConnection)<br />
+[:house:](Home)
 
 ----
 © Siemens AG, 2017

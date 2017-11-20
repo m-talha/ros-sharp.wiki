@@ -1,7 +1,7 @@
 # 1.4.2 [TurtleBot2](http://www.turtlebot.com/turtlebot2/)
 **Note:** This tutorial assumes that you have completed the previous tutorials:
-* [1.2 Ubuntu on Oracle VM](1_2_UbuntuOnOracleVM.md)
-* [1.3 ROS on Ubuntu](1_3_ROSOnUbuntu.md)
+* [1.2 Ubuntu on Oracle VM](1_2_UbuntuOnOracleVM)
+* [1.3 ROS on Ubuntu](1_3_ROSOnUbuntu)
 
 In this tutorial it is explained how to setup the example robot [TurtleBot2](http://www.turtlebot.com/turtlebot2/).
 *  Install the required [TurtleBot2](http://www.turtlebot.com/turtlebot2/) sources
@@ -40,11 +40,11 @@ Let us take a look at each line in detail.
 	<param name="port" value="9090"/>
 </include>
 ```
-...launches the `rosbridge_websocket` server on `http://${IP_ADDRESS_OF_ROS_MACHINE}:9090`. This is necessary for [this tutorial](3_1_ImportingURDFFromROS.md) to connect [Unity3D](https://unity3d.com/) to [ROS](http://www.ros.org/).
+...launches the `rosbridge_websocket` server on `http://${IP_ADDRESS_OF_ROS_MACHINE}:9090`. This is necessary for [this tutorial](3_1_ImportingURDFFromROS) to connect [Unity3D](https://unity3d.com/) to [ROS](http://www.ros.org/).
 ```
 <node name="file_server" pkg="file_server" type="file_server" output="screen"/>
 ```
-...launches the [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) node that runs a service that accepts file name requests that start with `package://` and are of type `.dae`, and responds with the contents of the file. See the [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) repository for more details. This is necessary for [this tutorial](3_1_ImportingURDFFromROS.md) to import the right files from [ROS](http://www.ros.org/) to [Unity3D](https://unity3d.com/).
+...launches the [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) node that runs a service that accepts file name requests that start with `package://` and are of type `.dae`, and responds with the contents of the file. See the [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) repository for more details. This is necessary for [this tutorial](3_1_ImportingURDFFromROS) to import the right files from [ROS](http://www.ros.org/) to [Unity3D](https://unity3d.com/).
 ```
 <include file="$(find turtlebot_gazebo)/launch/turtlebot_world.launch">
 </include>
@@ -52,9 +52,9 @@ Let us take a look at each line in detail.
 ...includes the standard `.launch` file for simulating the [TurtleBot2](http://www.turtlebot.com/turtlebot2/) in [Gazebo](http://gazebosim.org/). In additon this `.launch` file accomplishes the `robot_description` and `robot/name` parameters to be published to the parameter server.
 * Copy this `getting_started3.launch` file to the folder `launch` in your [ROS](http://www.ros.org/) package.
 
-[&leftarrow; Previous Tutorial: 1.4.1 NextageOpen](1_4_1_NextageOpen.md)<br />
-[&rightarrow; Next Tutorial: 2. Application examples without ROS connection](2_ApplicationExamplesWithoutROSConnection.md)<br />
-[:house:](Home.md)
+[&leftarrow; Previous Tutorial: 1.4.1 NextageOpen](1_4_1_NextageOpen)<br />
+[&rightarrow; Next Tutorial: 2. Application examples without ROS connection](2_ApplicationExamplesWithoutROSConnection)<br />
+[:house:](Home)
 
 ----
 © Siemens AG, 2017
