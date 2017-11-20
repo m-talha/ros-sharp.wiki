@@ -11,10 +11,7 @@ These scripts can be used for every joint.
 * Drag and drop the two scripts from the Project window to the Hierarchy window to the desired joint. (In this example the `HEAD_JOINT0_Link (revolute Joint: HEAD_JOINT0)` is used)
 * The Inspector window of this joint looks like this:<br />
 ![Inspector window](img/InspectorWindow.PNG)
-* Insert the `Lower Limit`, `Upper Limit` and `Step` f. e.:
- * `Lower Limit` `-90`
- * `Upper Limit` `90`
- * `Step` `1`
+* Insert the `Step` f. e.: `1`
 * the `Angle Set Point` defines the angle the joint has to move to and can be set to any desired number
 * the joint can also be controlled with a certain axis, defined in `Edit` > `Project Settings` > `Input`
  * `AxisInput` gives information about the active button of the axis
