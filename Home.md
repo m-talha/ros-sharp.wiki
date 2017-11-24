@@ -1,6 +1,6 @@
 # [<img src="img/RosSharpLogo.png" width="480" alt ="ROS#"/>](https://github.com/siemens/ros-sharp) #
 
-# User documentation
+# User Documentation
 ## [1. Installation and Configuration](1_InstallationAndConfiguration)
 ### [1.1 Unity3D on Windows](1_1_Unity3DOnWindows)
 ### [1.2 Ubuntu on Oracle VM](1_2_UbuntuOnOracleVM)
@@ -19,7 +19,8 @@
 <!---### [3.3 Controlling a ROS robot via Unity3D]()--->
 # Developer Documentation
 ## [ROS# Namespace Organization](NamespaceOrganization)
-## [ROS# Asset Folders](AssetFolders)
+## [ROS# Unity3D Asset Folder Organization](AssetFolders)
+## [ROS# Unity3D Class Naming Guidelines](ClassNaming)
 
 ----
 © Siemens AG, 2017
