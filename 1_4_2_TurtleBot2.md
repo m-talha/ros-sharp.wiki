@@ -44,7 +44,7 @@ Let us take a look at each line in detail.
 ```
 <node name="file_server" pkg="file_server" type="file_server" output="screen"/>
 ```
-...launches the [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) node that runs a service that accepts file name requests that start with `package://` and are of type `.dae`, and responds with the contents of the file. See the [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) repository for more details. This is necessary for [this tutorial](3_1_ImportingURDFFromROS) to import the right files from [ROS](http://www.ros.org/) to [Unity3D](https://unity3d.com/).
+...launches the [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) node that runs a service that accepts file name requests that start with `package://` and are of type `.dae`, and responds with the contents of the file. See the [file_server](https://github.com/siemens/ros-sharp/tree/master/ROS/file_server) repository for more details. This is necessary for [this tutorial](3_1_ImportingURDFFromROS) to import the right files from [ROS](http://www.ros.org/) to [Unity3D](https://unity3d.com/).
 ```
 <include file="$(find turtlebot_gazebo)/launch/turtlebot_world.launch">
 </include>

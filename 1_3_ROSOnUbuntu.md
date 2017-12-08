@@ -8,7 +8,7 @@
 sudo apt-get install ros-kinetic-rosbridge-server
 ```
 See http://wiki.ros.org/rosbridge_suite for further info.
-* Place the [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) package in the `src` folder of your catkin workspace
+* Place the [file_server](https://github.com/siemens/ros-sharp/tree/master/ROS/file_server) package in the `src` folder of your catkin workspace
 * Build by running `$ catkin_make` from the root folder of your catkin workspace
 
 [&leftarrow; Previous Tutorial: 1.2 Ubuntu on Oracle VM](1_2_UbuntuOnOracleVM)<br />
