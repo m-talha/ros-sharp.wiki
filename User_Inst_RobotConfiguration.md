@@ -1,11 +1,7 @@
 # 1.4 Robot Configuration
 In order to import URDF from [ROS](http://www.ros.org/) to [Unity3D](https://unity3d.com/) a running ROS instance publishing the `.urdf` as `robot_description` parameter on the parameter server is required. In the tutorials different robots are used. In the following tutorials it is shown how to setup those robots:
-* [NextageOpen](1_4_1_NextageOpen)
-* [TurtleBot2](1_4_2_TurtleBot2)
-
-[&leftarrow; Previous Tutorial: 1.3 ROS on Ubuntu](1_3_ROSOnUbuntu)<br />
-[&rightarrow; Next Tutorial: 1.4.1 NextageOpen](1_4_1_NextageOpen)<br />
-[:house:](Home)
+* [NextageOpen](User_Inst_NextageOpen)
+* [TurtleBot2](User_Inst_TurtleBot2)
 
 ----
 © Siemens AG, 2017

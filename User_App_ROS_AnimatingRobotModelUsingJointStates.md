@@ -1,11 +1,11 @@
-# Animating a robot model using the topic `/joint_states`
+# 3.2.1 Animating a robot model using the topic `/joint_states`
 **Note:** This tutorial assumes that you have completed the previous tutorials:
-* [1.1 Unity3D on Windows](1_1_Unity3DOnWindows)
-* [1.3 ROS on Ubuntu](1_3_ROSOnUbuntu)
-* [1.4 Robot configuration](1_4_RobotConfiguration)
-* [3.1 Importing URDF from ROS](3_1_ImportingURDFFromROS) using the robot [NextageOpen](http://nextage.kawada.jp/en/open/)
+* [1.1 Unity3D on Windows](User_Inst_Unity3DOnWindows)
+* [1.3 ROS on Ubuntu](User_Inst_ROSOnUbuntu)
+* [1.4 Robot configuration](User_Inst_RobotConfiguration)
+* [3.1 Importing URDF from ROS](User_App_ROS_ImportingURDFFromROS) using the robot [NextageOpen](http://nextage.kawada.jp/en/open/)
 
-When launching the `getting_started2.launch` file (see [this tutorial](1_4_1_NextageOpen)), the `joint-state-controller` GUI containing sliders for each joint appears.<br />
+When launching the `getting_started2.launch` file (see [this tutorial](User_Inst_NextageOpen)), the `joint-state-controller` GUI containing sliders for each joint appears.<br />
 Now we want to move the robot in [Unity3D](https://unity3d.com/) using the sliders of the `joint_state_publisher`.
 Therefor, some additional scripts are needed:
 * `JointStateManager.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/`)
@@ -30,10 +30,6 @@ Now all required scripts are included and the model is ready to move.
 ```
 * In the Inspector window of the GameObject `Patchers` click on `Apply JointStateManagers`. This enables the robot in [Unity3D](https://unity3d.com/) to move.
 * Now moving the sliders of the `joint_state_publisher` in  [ROS](http://www.ros.org/) moves the robot in [Unity3D](https://unity3d.com/)
-
-[&leftarrow; Previous Tutorial: 3.2 Animating a robot model in Unity3D via ROS](3_2_AnimatingRobotModelInUnityViaROS)<br />
-[&rightarrow; Next Tutorial: 3.2.2 Animating a robot model using /odom](3_2_2_AnimatingRobotModelUsingOdom)<br />
-[:house:](Home)
 
 ----
 © Siemens AG, 2017

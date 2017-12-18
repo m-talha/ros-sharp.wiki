@@ -17,12 +17,8 @@ Once the plugins have been loaded, the following new menu items will show up:
 ![ROSbridge in Unity](img/UnityROSbridge.png)<br />
 * `GameObject` > `3D Object` > `URDF Model`<br />
 ![URDF# in Unity](img/UnityURDFModel.png)<br />
-Furthermore various scripts and GameObjects are now contained in the `Assets` folder. These accomplish different functionalities explained in the tutorials of section [2](2_ApplicationExamplesWithoutROSConnection) and [3](3_ApplicationExamplesWithROSConnection) .<br />
+Furthermore various scripts and GameObjects are now contained in the `Assets` folder. These accomplish different functionalities explained in the tutorials of section [2](User_App_NoROS_ApplicationExamplesWithoutROSConnection) and [3](User_App_ROS_ApplicationExamplesWithROSConnection) .<br />
 ![Assets folder in Unity](img/UnityAssets.PNG)<br />
-
-[&leftarrow; Previous Tutorial: 1. Installation and Configuration](1_InstallationAndConfiguration)<br />
-[&rightarrow; Next Tutorial: 1.2 Ubuntu on Oracle VM](1_2_UbuntuOnOracleVM)<br />
-[:house:](Home)
 
 ----
 © Siemens AG, 2017

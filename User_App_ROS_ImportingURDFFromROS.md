@@ -1,10 +1,10 @@
 # 3.1 Importing a URDF from ROS
 **Note:** This tutorial assumes that you have completed the previous tutorials:
-* [1.1 Unity3D on Windows](1_1_Unity3DOnWindows)
-* [1.3 ROS on Ubuntu](1_3_ROSOnUbuntu)
-* [1.4 Robot configuration](1_4_1_NextageOpen)
+* [1.1 Unity3D on Windows](User_Inst_Unity3DOnWindows)
+* [1.3 ROS on Ubuntu](User_Inst_ROSOnUbuntu)
+* [1.4 Robot configuration](User_Inst_RobotConfiguration)
 
-* in Ubuntu launch the `gettingstarted2.launch` file explained earlier in [this tutorial](1_4_1_NextageOpen).
+* in Ubuntu launch the `gettingstarted2.launch` file explained earlier in [this tutorial](User_Inst_NextageOpen).
 ```
 $ roslaunch file_server getting_started2.launch
 ```
@@ -79,7 +79,7 @@ registered capabilities (classes):
 ```
 
 * In [Unity3D](https://unity3d.com/) go to `RosBridgeClient` > `Import URDF Assets...` and a dialog box appears
-* Change the address to the IP address of `enp0s8` mentioned earlier in [this tutorial](1_2_UbuntuOnOracleVM) and the port to `9090` as displayed in the `roslaunch` terminal. `ws://xxx.xxx.xxx.xxx:9090`<br />
+* Change the address to the IP address of `enp0s8` mentioned earlier in [this tutorial](User_Inst_UbuntuOnOracleVM) and the port to `9090` as displayed in the `roslaunch` terminal. `ws://xxx.xxx.xxx.xxx:9090`<br />
 ![UrdfImporter](img/URDFImporter.PNG)<br />
 * Clicking the button `Read Robot Description` initiates the import and leads to the following output in the `roslaunch` terminal
 
@@ -122,10 +122,6 @@ O] [1506521487.705067591]: get_file request: package://nextage_description/urdf/
 ![URDF Assets imported](img/URDFAssetsImported.PNG)<br />
 * Clicking `Yes` leads to a creation of a GameObject in the scene<br />
 ![Robot in Unity](img/RobotUnity.PNG)<br />
-
-[&leftarrow; Previous Tutorial: 3. Application examples with ROS connection](3_ApplicationExamplesWithROSConnection)<br />
-[&rightarrow; Next Tutorial: 3.2 Animating a robot model in Unity3D via ROS](3_2_AnimatingRobotModelInUnityViaROS)<br />
-[:house:](Home)
 
 ----
 © Siemens AG, 2017

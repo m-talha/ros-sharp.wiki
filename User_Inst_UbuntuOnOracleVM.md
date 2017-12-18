@@ -12,11 +12,7 @@ In the settings of the Ubuntu VM add two new network adapters.
 In both set the Promiscuous mode to `allow VMs` and set the `Cable Connected` tag.
 
 In Ubuntu type `$ ifconfig` to check the network configuration and to verify your Ethernet connection to the Windows OS.
-The IP address (`enp0s8`) of the Ubuntu system will be used by [rosbridge_suite](http://wiki.ros.org/rosbridge_suite?distro=kinetic) and [RosBridgeClient](https://github.com/siemens/ros-sharp/tree/master/RosBridgeClient) as mentioned later in [this tutorial](3_1_ImportingURDFFromROS).
-
-[&leftarrow; Previous Tutorial: 1.1 Unity3D on Windows](1_1_Unity3DOnWindows)<br />
-[&rightarrow; Next Tutorial: 1.3 ROS on Ubuntu](1_3_ROSOnUbuntu)<br />
-[:house:](Home)
+The IP address (`enp0s8`) of the Ubuntu system will be used by [rosbridge_suite](http://wiki.ros.org/rosbridge_suite?distro=kinetic) and [RosBridgeClient](https://github.com/siemens/ros-sharp/tree/master/RosBridgeClient) as mentioned later in [this tutorial](User_App_ROS_ImportingURDFFromROS).
 
 ----
 © Siemens AG, 2017
