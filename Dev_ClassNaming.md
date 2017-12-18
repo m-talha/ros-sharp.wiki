@@ -35,13 +35,11 @@ subscribing `/joint_states` topic, calling all [JointStateManager](https://githu
 * **Location:** optional, preferably close to the componante which provides or recieves the data.
 
 ## Patcher ##
-* **Description:** 
+* **Description:**
 Typically an imported URDF model needs some application-specific adjustments in Unity3D.
 A Patcher class applies these modifications to the URDF GameObject. Ideally, all adjustements in GameObjects created via an UrdfImport are realized by a combination of simple patchers, such that an updated URDF model can be re-imported and adjusted easily at a later point of time.
 * **Location:**  in a particular patcher GameObject outside the URDF model
 * **Example:** All Patchers are located [in the UrdfPatcher folder](https://github.com/siemens/ros-sharp/tree/master/Unity3D/Assets/RosSharp/Editor/UrdfPatcher).
- 
-[:house:](Home)
 
 ----
 � Siemens AG, 2017

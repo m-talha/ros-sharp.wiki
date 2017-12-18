@@ -13,8 +13,6 @@ We use the following Asset Folder structure for organizing ROS# Assets in Unity3
 
 `Editor`
 
-[:house:](Home)
-
 ----
 � Siemens AG, 2017
 Author: Dr. Martin Bischoff (martin.bischoff@siemens.com)
