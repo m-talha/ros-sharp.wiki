@@ -1,5 +1,6 @@
 # Wiki
 [Home](Home)<br />
+
 ## User Documentation
 [**1.** Installation and Configuration](User_Inst_InstallationAndConfiguration)<br />
 [**1.1** Unity3D on Windows](User_Inst_Unity3DOnWindows)<br />
@@ -17,8 +18,16 @@
 [**3.2.1** Animating a robot model using `/joint_states`](User_App_ROS_AnimatingRobotModelUsingJointStates)<br />
 [**3.2.2.** Animating a robot model using `/odom`](User_App_ROS_AnimatingRobotModelUsingOdom)<br />
 <!---### [3.3 Controlling a ROS robot via Unity3D]()--->
+
 ## Developer Documentation
-[ROS# Namespace Organization](Dev_NamespaceOrganization)<br />
-[ROS# Unity3D Asset Folder Organization](Dev_AssetFolders)<br />
-[ROS# Unity3D Class Naming Guidelines](Dev_ClassNaming)<br />
+[Hardware Independence](Dev_HardwareIndependence)<br />
 [License Headers](Dev_LicenseHeaders)<br />
+[Namespace Organization](Dev_NamespaceOrganization)<br />
+[Unity3D Asset Folder Organization](Dev_AssetFolders)<br />
+[Unity3D Class Naming Guidelines](Dev_ClassNaming)<br />
+
+## General Information
+[Application Showcases](Info_Showcases)<br />
+[Publications](Info_Publications)<br />
+
+

@@ -17,11 +17,17 @@
 #### [3.2.1 Animating a robot model using `/joint_states`](User_App_ROS_AnimatingRobotModelUsingJointStates)
 #### [3.2.2. Animating a robot model using `/odom`](User_App_ROS_AnimatingRobotModelUsingOdom)
 <!---### [3.3 Controlling a ROS robot via Unity3D]()--->
-# Developer Documentation
-## [ROS# Namespace Organization](Dev_NamespaceOrganization)
-## [ROS# Unity3D Asset Folder Organization](Dev_AssetFolders)
-## [ROS# Unity3D Class Naming Guidelines](Dev_ClassNaming)
-## [License Headers](Dev_LicenseHeaders)
+
+## Developer Documentation
+* [Hardware Independence](Dev_HardwareIndependence)
+* [License Headers](Dev_LicenseHeaders)
+* [Namespace Organization](Dev_NamespaceOrganization)
+* [Unity3D Asset Folder Organization](Dev_AssetFolders)
+* [Unity3D Class Naming Guidelines](Dev_ClassNaming)
+
+## General Information
+* [Application Showcases](Info_Showcases)
+* [Publications](Info_Publications)
 
 ----
 © Siemens AG, 2017
