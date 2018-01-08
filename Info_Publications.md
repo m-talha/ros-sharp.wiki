@@ -4,6 +4,7 @@
 
 * [ROS Discourse (Dec. 13, 2017)](https://discourse.ros.org/t/ros-on-github-com-siemens-ros-sharp/3405)
 * [Unity Forums (Dec. 13, 2017)](https://forum.unity.com/threads/ros-ros-ros-unity-communication-package.508725/)
+* [ROS Industrial Blog (Jan. 8, 2018)](http://rosindustrial.org/news/2018/1/8/announcing-ros)
 
 ## Videos
 
@@ -14,6 +15,6 @@
 
 ---
 
-© Siemens AG, 2017
+© Siemens AG, 2017-2018
 
 Author: Dr. Martin Bischoff (martin.bischoff@siemens.com)
