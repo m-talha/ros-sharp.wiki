@@ -6,7 +6,7 @@
 In this tutorial it is explained how to setup the example robot [NextageOpen](http://nextage.kawada.jp/en/open/).
 *  Clone the `rtmros_nextage` repository into the `src` folder of your catkin workspace to get the [NextageOpen](http://nextage.kawada.jp/en/open/) sources
 ```
-git clone https://github.com/tork-a/rtmros_nextage
+git clone https://github.com/tork-a/rtmros_nextage.git
 ```
 
 In the folder `rtmros_nextage/nextage_description/urdf` you can find the `.urdf` file of the robot `NextageOpen.urdf`. Furthermore, the meshes are contained in the folder `rtmros_nextage/nextage_description/urdf/meshes` .
