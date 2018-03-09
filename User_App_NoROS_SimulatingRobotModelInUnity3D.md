@@ -1,6 +1,6 @@
-# 2.2 Simulating a robot model in [Unity3D](https://unity3d.com/)
+# 3.2 Simulating a robot model in [Unity](https://unity3d.com/)
 **Note:** This tutorial assumes that you have completed the previous tutorials:
-* [1.1 Unity3D on Windows](User_Inst_Unity3DOnWindows)
+* [1.1 Unity on Windows](User_Inst_Unity3DOnWindows)
 * [2.1 Importing URDF on Windows](User_App_NoROS_ImportingURDFOnWindows)
 
 To move the imported robot, two additional scripts are required:
@@ -25,5 +25,6 @@ It is possible to move more than one joint at a time. Therefor, drag and drop th
 ![Moving Robot](img/MovingRobot.PNG)<br />
 
 ----
-© Siemens AG, 2017
-Author: Verena Röhrl (verena.roehrl@siemens.com)
+© Siemens AG, 2017-2018
+Author: Verena Röhrl
+(verena.roehrl@siemens.com)

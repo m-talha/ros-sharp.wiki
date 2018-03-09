@@ -1,4 +1,4 @@
-# 1.4.1 [NextageOpen](http://nextage.kawada.jp/en/open/)
+# 1.6 [NextageOpen](http://nextage.kawada.jp/en/open/)
 **Note:** This tutorial assumes that you have completed the previous tutorials:
 * [1.2 Ubuntu on Oracle VM](User_Inst_UbuntuOnOracleVM)
 * [1.3 ROS on Ubuntu](User_Inst_ROSOnUbuntu)
@@ -11,9 +11,10 @@ git clone https://github.com/tork-a/rtmros_nextage.git
 
 In the folder `rtmros_nextage/nextage_description/urdf` you can find the `.urdf` file of the robot `NextageOpen.urdf`. Furthermore, the meshes are contained in the folder `rtmros_nextage/nextage_description/urdf/meshes` .
 
-In the simplest scenario the `.urdf` as `robot_description` parameter and the `robot/name` parameter have to be published to the parameter server and the `rosbridge_websocket` server and [`file_server`](https://github.com/siemens/ros-sharp/tree/master/file_server) are needed to set up the connection to [Unity3D](https://unity3d.com/).
-* This is accomplished by this `getting_started2.launch` file:
-```
+In the simplest scenario the `.urdf` as `robot_description` parameter and the `robot/name` parameter have to be published to the parameter server and the `rosbridge_websocket` server and [`file_server`](https://github.com/siemens/ros-sharp/tree/master/file_server) are needed to set up the connection to [Unity](https://unity3d.com/).
+* This is accomplished by the `getting_started2.launch` file
+
+<!---```
 <launch>
 	<arg name="gui" default="true"/>
 
@@ -60,8 +61,9 @@ Let us take a look at each line in detail.
 <node name="file_server" pkg="file_server" type="file_server" output="screen"/>
 ```
 ...launches the [file_server](https://github.com/siemens/ros-sharp/tree/master/ROS/file_server) node that runs a service that accepts file name requests that start with `package://` and are of type `.dae`, and responds with the contents of the file. See the [file_server](https://github.com/siemens/ros-sharp/tree/master/ROS/file_server) repository for more details. This is necessary for [this tutorial](User_App_ROS_ImportingURDFFromROS) to import the right files from [ROS](http://www.ros.org/) to [Unity3D](https://unity3d.com/).
-* Copy this `getting_started2.launch` file to the folder `launch` in your [ROS](http://www.ros.org/) package.
+* Copy this `getting_started2.launch` file to the folder `launch` in your [ROS](http://www.ros.org/) package.--->
 
 ----
-© Siemens AG, 2017
-Author: Verena Röhrl (verena.roehrl@siemens.com)
+© Siemens AG, 2017-2018
+Author: Verena Röhrl
+(verena.roehrl@siemens.com)

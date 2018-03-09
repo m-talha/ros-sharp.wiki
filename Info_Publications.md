@@ -1,20 +1,20 @@
 # Publications
 
 ## Blog Posts
-
+* [ROS Industrial Blog (Jan. 8, 2018)](http://rosindustrial.org/news/2018/1/8/announcing-ros)
 * [ROS Discourse (Dec. 13, 2017)](https://discourse.ros.org/t/ros-on-github-com-siemens-ros-sharp/3405)
 * [Unity Forums (Dec. 13, 2017)](https://forum.unity.com/threads/ros-ros-ros-unity-communication-package.508725/)
-* [ROS Industrial Blog (Jan. 8, 2018)](http://rosindustrial.org/news/2018/1/8/announcing-ros)
+
 
 ## Videos
 
+* [YoutTube (Mar. 9, 2018): ROS#: Gazebo Simulation Example](https://youtu.be/Oby36fUCg5Y)
 * [YoutTube (Dec. 13, 2017): ROS#: Robot Simulation in Unity ](https://www.youtube.com/watch?v=cjp75A_HBSs)
-* [YoutTube (Dec. 13, 2017): ROS#: Robot Visualization in Unity (Dec. 13, 2017)](https://www.youtube.com/watch?v=wo3hwsPFEPY&t=2s)
-* [YoutTube (Dec. 13, 2017): ROS#: Robot Teleoperation in Unity (Dec. 13, 2017)](https://www.youtube.com/watch?v=OytzagQirrk)
-* [YoutTube (Dec. 13, 2017): ROS#: Robot Model Import to Unity (Dec. 13, 2017)](https://www.youtube.com/watch?v=EhSbufLlvvc)
+* [YoutTube (Dec. 13, 2017): ROS#: Robot Visualization in Unity](https://www.youtube.com/watch?v=wo3hwsPFEPY&t=2s)
+* [YoutTube (Dec. 13, 2017): ROS#: Robot Teleoperation in Unity](https://www.youtube.com/watch?v=OytzagQirrk)
+* [YoutTube (Dec. 13, 2017): ROS#: Robot Model Import to Unity](https://www.youtube.com/watch?v=EhSbufLlvvc)
 
 ---
 
 © Siemens AG, 2017-2018
-
 Author: Dr. Martin Bischoff (martin.bischoff@siemens.com)
