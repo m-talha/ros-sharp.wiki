@@ -1,11 +1,11 @@
-# 1.4 Gazebo Setup for VM
+# 1.4 [Gazebo](http://gazebosim.org/) Setup for VM
 **Note:** This tutorial assumes that you have completed the previous tutorials:
 * [1.2 Ubuntu on Oracle VM](User_Inst_UbuntuOnOracleVM)
 * [1.3 ROS on Ubuntu](User_Inst_ROSOnUbuntu)
 
-In this tutorial it is explained how to setup Gazebo for robot simulation in ROS.
+In this tutorial it is explained how to setup [Gazebo](http://gazebosim.org/) for robot simulation in [ROS](http://www.ros.org/).
 
-**Note:** Due to the use of Oracle VM VirtualBox, there may occur a rendering issue with Gazebo. In order to avoid this, Gazebo version 7.11.0 is used, which is provided in The OSRF repository.
+**Note:** Due to the use of Oracle VM VirtualBox, there may occur a rendering issue with [Gazebo](http://gazebosim.org/). In order to avoid this, [Gazebo](http://gazebosim.org/) version 7.11.0 is used, which is provided in The OSRF repository.
 
  * Setup your computer to accept software from packages.osrfoundation.org and install the Gazebo7 packages.
 ```

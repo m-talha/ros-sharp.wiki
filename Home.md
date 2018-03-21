@@ -1,4 +1,4 @@
-# [<img src="img/RosSharpLogo.png" width="480" alt ="ROS#"/>](https://github.com/siemens/ros-sharp) #
+# [<img src="img/Home_RosSharpLogo.png" width="480" alt ="ROS#"/>](https://github.com/siemens/ros-sharp) #
 
 ## User Documentation
 ### [1. Installation and Configuration](User_Inst_InstallationAndConfiguration)
@@ -8,7 +8,7 @@
 * [1.4 Gazebo Setup on VM](User_Inst_Gazebo)
 * [1.5 TurtleBot2](User_Inst_TurtleBot2)
 
-### [2.Application examples with ROS connection](User_App_ROS_ApplicationExamplesWithROSConnection)
+### [2. Application examples with ROS connection](User_App_ROS_ApplicationExamplesWithROSConnection)
 * [2.1 Importing a URDF from ROS](User_App_ROS_ImportingURDFFromROS)
 * [2.2 Gazebo Simulation Example](User_App_ROS_GazeboSimulationExample)
 * [2.3 Unity Simulation Example](User_App_ROS_UnitySimulationExample)

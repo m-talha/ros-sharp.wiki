@@ -1,34 +1,38 @@
-# 2.3 Unity Simulation Example
+# 2.3 [Unity](https://unity3d.com/) Simulation Example
 **Note:** This tutorial assumes that you have completed the previous tutorials:
+* [1.1 Unity3D on Windows](User_Inst_Unity3DOnWindows)
+* [1.2 Ubuntu on Oracle VM](User_Inst_UbuntuOnOracleVM)
+* [1.3 ROS on Ubuntu](User_Inst_ROSOnUbuntu)
+* [1.5 TurtleBot2](User_Inst_TurtleBot2)
 * [2.1 Importing a URDF from ROS](User_App_ROS_ImportingURDFFromROS)
 
 ## Overview
-This application of ROS# illustrates the communication between Unity and ROS in which the real time simulation takes place in Unity. The following figure illustrates the general schema of the application.
+This application of [ROS#](https://github.com/siemens/ros-sharp) illustrates the communication between [Unity](https://unity3d.com/) and [ROS](http://www.ros.org/) in which the real time simulation takes place in [Unity](https://unity3d.com/). The following figure illustrates the general schema of the application.
 
-![General Picture](img/BlockdiagrammUnity.png)<br />
+![General Picture](img/User_App_ROS_UnitySimulationExample_Blockdiagram.png)<br />
 
-The control signals are sent from ROS to Unity and the outcomes of Unity are captured by ROS for illustrative purposes.  
+The control signals are sent from [ROS](http://www.ros.org/) to [Unity](https://unity3d.com/). Consequently, the outcomes of [Unity](https://unity3d.com/) are captured by [ROS](http://www.ros.org/) to illustrate them using [rviz](http://wiki.ros.org/rviz) as an example.
 
-* Messages to be subscribed by Unity using ROS#:
+* Messages to be subscribed by [Unity](https://unity3d.com/) using [ROS#](https://github.com/siemens/ros-sharp):
  * `/sensor_msgs/joy`
 
-* Topics to be published by Unity using ROS#:
+* Topics to be published by [Unity](https://unity3d.com/) using [ROS#](https://github.com/siemens/ros-sharp):
  * `/odom`
  * `/joint_states`
  * `/unity_image/compressed`
 
-The movement of the mouse cursor in Ubuntu is used to control the TurtleBot2 in Unity. Therefore, the ROS node `mouse_to_joy.py` maps the movement of the mouse cursor to messages of the type `sensor_msgs/joy`. These are sent to the `rosbridge_websocket` to be captured by Unity.
+The movement of the mouse cursor in Ubuntu is used to control the [TurtleBot2](http://www.turtlebot.com/turtlebot2/) in [Unity](https://unity3d.com/). Therefore, the [ROS](http://www.ros.org/) node `mouse_to_joy.py` maps the movement of the mouse cursor to messages of the type `sensor_msgs/joy`. These are sent to the `rosbridge_websocket` to be captured by [Unity](https://unity3d.com/).
 
-In Unity the robot will move according to the captured movement of the mouse cursor in Ubuntu and the topics `/odom`, `/joint_states` and `/unity_image/compressed` are published for further processing using ROS#.
+In [Unity](https://unity3d.com/) the robot will move according to the captured movement of the mouse cursor in Ubuntu and the topics `/odom`, `/joint_states` and `/unity_image/compressed` are published for further processing using [ROS#](https://github.com/siemens/ros-sharp).
 
 ## Preparation
-### Setting up the Unity scene: Linking URDF to [ROS#](https://github.com/siemens/ros-sharp)
+### Setting up the [Unity](https://unity3d.com/) scene: Linking URDF to [ROS#](https://github.com/siemens/ros-sharp)
 
-* Make sure that you followed [this tutorial](User_App_ROS_ImportingURDFFromROS). You should already have the URDF model imported into Unity.
-* Import the Unity scene `UnitySimulationScene.unity` from [here](https://github.com/siemens/ros-sharp/releases) and the required Unity scene will be complete and ready to use.
-* **OR:** Create the Unity scene by hand by reproducing the following steps to learn more about particular components and how they collaborate. (a video will be published soon)
+* Make sure that you followed [this tutorial](User_App_ROS_ImportingURDFFromROS). You should already have imported the URDF model to [Unity](https://unity3d.com/).
+* Import the [Unity](https://unity3d.com/) scene `UnitySimulationScene.unity` from [here](https://github.com/siemens/ros-sharp/releases) and the required [Unity](https://unity3d.com/) scene will be complete and ready to use.
+* **OR:** Create the [Unity](https://unity3d.com/) scene from scratch by reproducing the following steps shown in [this video](https://youtu.be/3VzD1oidwxo) to learn more about particular components and how they interact.
 
-* Create an empty GameObject in the scene. Rename it `RosConnector` for convenience. Drag and drop the script `RosConnector.cs` to this GameObject and change the `Ros Bridge Server Url` to the IP address of `enp0s8` mentioned earlier in [this tutorial](User_Inst_UbuntuOnOracleVM). `ws://xxx.xxx.xxx.xxx:9090`<br />
+<!---* Create an empty GameObject in the scene. Rename it `RosConnector` for convenience. Drag and drop the script `RosConnector.cs` to this GameObject and change the `Ros Bridge Server Url` to the IP address of `enp0s8` mentioned earlier in [this tutorial](User_Inst_UbuntuOnOracleVM). `ws://xxx.xxx.xxx.xxx:9090`<br />
 * In the same GameObject `RosConnector` drag and drop the script `UrdfPatcher.cs` and link the URDF Model to the UrdfPatcher by dragging the object `turtlebot/base_footprint/base_link` and dropping it into the slot `Urdf Model` of the `Urdf Patcher`.
 * Create an empty GameObject `JointStateProvider` and drag and drop the script `JointStateProvider.cs` into it. Insert `UnityFrameId` as `Frame Id`.
 * In the GameObject `RosConnector` change the settings as follows:
@@ -85,8 +89,8 @@ In Unity the robot will move according to the captured movement of the mouse cur
 * In the game object `RosConnector`, click on `Add Component`, and add `Subscriber.cs`. Change the field `Topic` to `/camera/rgb/image_raw/compressed`. Please link the urdf model to the `Subscriber` by dragging the object `ImageReceiver` and dropping it into the slot `MessageReceiver`. Change the field `Time Step` to `0.05`.--->
 
 ### Setting up ROS
-* Make sure that you followed [this](User_Inst_ROSOnUbuntu) and [this tutorial](User_Inst_TurtleBot2).  
-* Place the folder `unity_simulation_scene` inside the `src` folder of your workspace and re-build your workspace.
+* Make sure that you followed [this tutorial](User_Inst_TurtleBot2).  
+* Place the folder `unity_simulation_scene` (from [here](https://github.com/siemens/ros-sharp/tree/master/ROS)) inside the `src` folder of your workspace and rebuild your workspace.
 * Run the following command in your terminal:
 ```
 $ roslaunch unity_simulation_scene unity_simulation_scene.launch
@@ -95,12 +99,15 @@ This will launch `rosbridge_websocket`, `file_server`, `mouse_to_joy` and `rqt_g
 
 ## Execution
 
-As soon as all ROS nodes are launched, the robot in Unity is ready to move.
-* When the `Play` button in pressed and the mouse cursor in Ubuntu is moved the TurtleBot2 will move in Unity.
+As soon as all [ROS](http://www.ros.org/) nodes are launched, the robot in [Unity](https://unity3d.com/) is ready to move.
+* When the `Play` button in pressed and the mouse cursor in Ubuntu is moved the [TurtleBot2](http://www.turtlebot.com/turtlebot2/) will move in [Unity](https://unity3d.com/).
 * After clicking the refresh button in the `rqt_graph`, a network similar to the following figure appears:
-![rqt_graph](img/rqt_graph2.png)<br />
-It can be seen here that the topic`/joy` is published by the ROS node `mouse_to_joy` and it is sent to Unity using `rosbridge_websocket`.
-![playbutton](img/UnitySimulationScene.PNG)<br />
+![rqt_graph](img/User_App_ROS_UnitySimulationExample_RQTGraph.png)<br />
+It can be seen here that the topic`/joy` is published by the ROS node `mouse_to_joy` and it is sent to [Unity](https://unity3d.com/) using `rosbridge_websocket`.
+![playbutton](img/User_App_ROS_UnitySimulationExample_Execution.PNG)<br />
+
+The topics `/odom`, `/joint_states` and `/unity_image/compressed` are published by [Unity](https://unity3d.com/) using [ROS#](https://github.com/siemens/ros-sharp) for further processing.
+This and the whole process of preparation and execution is demonstrated in [this video](https://youtu.be/3VzD1oidwxo).
 
 ----
 © Siemens AG, 2017-2018

@@ -9,8 +9,8 @@ In this tutorial it is explained how to setup the example robot [TurtleBot2](htt
 $ sudo apt-get install ros-kinetic-turtlebot ros-kinetic-turtlebot-apps ros-kinetic-turtlebot-interactions ros-kinetic-turtlebot-simulator ros-kinetic-kobuki-ftd ros-kinetic-ar-track-alvar-msgs ros-kinetic-turtlebot-gazebo
 ```
 
-In the simplest scenario the `.urdf` as `robot_description` parameter and the `robot/name` parameter have to be published to the parameter server, and the `rosbridge_websocket` server and [file_server](https://github.com/siemens/ros-sharp/tree/master/file_server) are needed to set up the connection to Unity.
-* This is accomplished by the `publish_description_turtlebot2.launch` file
+In the simplest scenario the `.urdf` as `robot_description` parameter and the `robot/name` parameter have to be published to the parameter server, whereas the `rosbridge_websocket` server and [file_server](https://github.com/siemens/ros-sharp/tree/master/ROS/file_server) are needed to set up the connection to [Unity](https://unity3d.com/).
+* This is accomplished by the `publish_description_turtlebot2.launch` file (see [here](https://github.com/siemens/ros-sharp/blob/master/ROS/file_server/launch/publish_description_turtlebot2.launch))
 * Copy this file to the folder `launch` of your `file_server` package.
 
 ----
