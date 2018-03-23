@@ -1,28 +1,23 @@
 # 3.2 Simulating a robot model in [Unity](https://unity3d.com/)
 **Note:** This tutorial assumes that you have completed the previous tutorials:
 * [1.1 Unity on Windows](User_Inst_Unity3DOnWindows)
-* [2.1 Importing URDF on Windows](User_App_NoROS_ImportingURDFOnWindows)
+* [3.1 Importing URDF on Windows](User_App_NoROS_ImportingURDFOnWindows)
 
-To move the imported robot, two additional scripts are required:
-* `AxisInput.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/`)
-* `JointTransformManager.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/UrdfPatcher/`)
+To move the imported robot by manipulating the joint transform, two additional scripts are required:
+* `JoyAxisJointTransformWriter.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/MessageHandling/`)
+* `DirectJoyAxisReceiver.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/MessageHandling/`)
 
 These scripts can be used for every joint.
-* Drag and drop the two scripts from the Project window to the Hierarchy window to the desired joint. (In this example the `HEAD_JOINT0_Link (revolute Joint: HEAD_JOINT0)` is used)
-* The Inspector window of this joint looks like this:<br />
-![Inspector window](img/InspectorWindow.PNG)
-* Insert the `Step` f. e.: `1`
-* the `Angle Set Point` defines the angle the joint has to move to and can be set to any desired number
-* the joint can also be controlled with a certain axis, defined in `Edit` > `Project Settings` > `Input`
- * `AxisInput` gives information about the active button of the axis
- * In the `AxisName` f.e. insert `Fire1`
- * Adapt the settings of `Fire1` like the following:<br />
- ![Input Manager](img/InputManager.PNG)<br />
- This allows you to move the joint by pressing `a` and `s`
-* press play and `a` and `s` respectively to move the joint
-
-It is possible to move more than one joint at a time. Therefor, drag and drop the two scripts to multiple joints and configure the desired input axis.<br />
-![Moving Robot](img/MovingRobot.PNG)<br />
+* Drag and drop the two scripts from the Project window to the Hierarchy window to the desired joint. (In this example the `ffmiddle (revolute Joint: FFJ2)`, `thdistal (revolute Joint: THJ1)` and `wrist (revolute Joint: WRJ2)` are used)
+* In each of these joints tag `Do Apply Unity Joint Limits` and set the `Step Length` of the `Joy Axis Joint Transform Writer (Script)` for example as follows:
+ * `ffmiddle (revolute Joint: FFJ2)`: `2`
+ * `thdistal (revolute Joint: THJ1)`: `1`
+ * `wrist (revolute Joint: WRJ2)`: `0.5`
+* In each of these joints define the `Axis Name` of the `Direct Joy Axis Receiver (Script)` (f.e. to `Fire1`) to set the desired input controller
+* In `Edit` > `Project Settings` > `Input` there is an overview of all input axes<br />
+![Input Manager](img/User_App_NoROS_SimulatingRobotModelInUnity3D_InputManager.PNG)<br />
+* After pressing play, pushing `a` and `s` respectively will move the joints <br />
+![Moving Shadow Hand](img/User_App_NoROS_SimulatingRobotModelInUnity3D_MovingShadowHand.png)<br />
 
 ----
 © Siemens AG, 2017-2018
