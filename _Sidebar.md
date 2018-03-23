@@ -14,6 +14,9 @@
 [**2.3** Unity Simulation Example](User_App_ROS_UnitySimulationExample)<br />
 
 ## Developer Documentation
+
+[How to add new Message Types](Dev_NewMessageTypes)<br />
+[Message Handling Code Map](https://github.com/siemens/ros-sharp/wiki/Dev_MessageHandlingCodeMap.pdf)
 [License Headers](Dev_LicenseHeaders)<br />
 
 ## General Information
