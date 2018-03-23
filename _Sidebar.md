@@ -7,7 +7,7 @@
 [**1.2** Ubuntu on Oracle VM](User_Inst_UbuntuOnOracleVM)<br />
 [**1.3** ROS on Ubuntu](User_Inst_ROSOnUbuntu)<br />
 [**1.4** Gazebo Setup on VM](User_Inst_Gazebo)<br />
-[**1.5** TurtleBot2](User_Inst_TurtleBot2)<br /><br />
+[**1.5** TurtleBot2](User_Inst_TurtleBot2)<br />
 [**1.6** Shadow Hand](User_Inst_ShadowHand)<br /><br />
 [**2.** Application examples with ROS connection](User_App_ROS_ApplicationExamplesWithROSConnection)<br />
 [**2.1** Importing a URDF from ROS](User_App_ROS_ImportingURDFFromROS)<br />

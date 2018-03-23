@@ -2,6 +2,7 @@
 **Note:** This tutorial assumes that you have completed the previous tutorials:
 * [1.1 Unity on Windows](User_Inst_Unity3DOnWindows)
 * [1.6 Shadow Hand](User_Inst_ShadowHand)
+</br>
 
 * Place the robot sources in the `Assets/Urdf` folder and make sure that you have this folder structure:<br />
 ```
