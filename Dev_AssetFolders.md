@@ -1,18 +1,20 @@
 # ROS# Asset Folders #
 
-We use the following Asset Folder structure for organizing ROS# Assets in the Unity3D project:
+The `Unity3D\Assets\RosSharp\`directory is structured as follows:
 
 * `RosSharp`
-    * `Editor`: all Editor-specific assets which are excluded from builds at runtime.
-        * `MeshImporter`: Scripts for proper import of meshes (.dae and .stl files) to Unity  
-        * `UrdfImporter`: UrdfImporter-specific Extensions for Unity
-        * `UrdfPatcher`: Automatic Patchers used in Unity Editor on imported URDF Models for typical Unity integration tasks
-
-    * `Plugins`: dlls
-    * `Scripts`: all Scripts and Assets required for runtime functionality in builds
-
-`Editor`
-
+    * `Editor`: Unity Editor-specific assets which are excluded from builds at runtime
+        * `CustomEditor`: Unity menu and inspector adjustments
+        * `MeshImporter`: Mesh import scrips for .dae and .stl files
+        * `UrdfImporter`: Unity specific UrdfImporter extensions
+    * `Plugins`: ROS# Code created outside Unity, in particular [RosBridgeClient.dll](https://github.com/siemens/ros-sharp/tree/master/RosBridgeClient) and [UrdfImporter.dll](https://github.com/siemens/ros-sharp/tree/master/UrdfImporter)
+    * `Prefabs`: Pre-assembled ROS# GameObjects for reference and re-use
+    * `Scenes`: Application example scenes
+    * `Scripts`:   Scripts providing runtime functionalities
+       * `Extensions`: Scripts containing extension methods
+       * `MessageHandling`: Unity components for handling a selection of ROS Message
+       * `RosCommunication`: Unity components for ROS communication
+       * `UrdfComponents`: Unity components for URDF model handling
 ----
 © Siemens AG, 2017-2018
 Author: Dr. Martin Bischoff (martin.bischoff@siemens.com)
