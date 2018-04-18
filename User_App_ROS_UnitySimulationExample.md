@@ -90,6 +90,10 @@ In [Unity](https://unity3d.com/) the robot will move according to the captured m
 
 ### Setting up ROS
 * Make sure that you followed [this tutorial](User_Inst_TurtleBot2).  
+* Install `python-xlib` (which is required by `mouse_to_joy.py`) via
+```
+sudo apt install python-xlib
+```
 * Place the folder `unity_simulation_scene` (from [here](https://github.com/siemens/ros-sharp/tree/master/ROS)) inside the `src` folder of your workspace and rebuild your workspace.
 * In the directory `unity_simulation_scene/scripts` make  the file `mouse_to_joy.py` executable by running
 ```
