@@ -71,6 +71,10 @@ The [Gazebo](http://gazebosim.org/) simulation publishes the topics `/odom`, `/j
 ### Setting up ROS
 * Make sure that you followed [this](https://github.com/siemens/ros-sharp/wiki/User_Inst_Gazebo) and [this](User_Inst_TurtleBot2) tutorial.
 * Place the folder `gazebo_simulation_scene` (from [here](https://github.com/siemens/ros-sharp/tree/master/ROS)) inside the `src` folder of your workspace and rebuild your workspace.
+* In the directory `gazebo_simulation_scene/scripts` make  the file `joy_to_twist.py` executable by running
+```
+chmod +x joy_to_twist.py
+```
 * Run the following command in your terminal:
 ```
 $ roslaunch gazebo_simulation_scene gazebo_simulation_scene.launch

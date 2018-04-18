@@ -91,6 +91,10 @@ In [Unity](https://unity3d.com/) the robot will move according to the captured m
 ### Setting up ROS
 * Make sure that you followed [this tutorial](User_Inst_TurtleBot2).  
 * Place the folder `unity_simulation_scene` (from [here](https://github.com/siemens/ros-sharp/tree/master/ROS)) inside the `src` folder of your workspace and rebuild your workspace.
+* In the directory `unity_simulation_scene/scripts` make  the file `mouse_to_joy.py` executable by running
+```
+chmod +x mouse_to_joy.py
+```
 * Run the following command in your terminal:
 ```
 $ roslaunch unity_simulation_scene unity_simulation_scene.launch
