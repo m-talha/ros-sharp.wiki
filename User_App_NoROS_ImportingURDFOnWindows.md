@@ -4,17 +4,25 @@
 * [1.6 Shadow Hand](User_Inst_ShadowHand)
 </br>
 
-* Place the robot sources in the `Assets/Urdf` folder and make sure that you have this folder structure:<br />
+## Copy the Model data into the Unity Asset folder
+
+### General Approach:
+1. Copy the `urdf` file into an arbitrary Asset subfolder.
+2. Copy all resources (mesh and texture files) into the same subfolder while maintaining the original folder structure of the ROS package.
+3. In [Unity](https://unity3d.com/) click `GameObject` > `3D Object` > `URDF Model` and select the `.urdf` file.
+
+### Shadow Hand Example:
+1. Copy the `shadowhand.urdf` from `simox_ros/sr_grasp_description/urdf` to:
 ```
-/Assets
-  /Urdf
-    /robot_dir
-      /robot_description
-      robot.urdf
+/Assets/Urdf/simox_ros/shadowhand.urdf
 ```
-* Hence, for the example of the [Shadow Hand](https://www.shadowrobot.com/products/dexterous-hand/) the URDF file `shadowhand.urdf`, that can be found in `simox_ros/sr_grasp_description/urdf`, has to be moved, so that we have the folder structure above
-* In [Unity](https://unity3d.com/) go to `GameObject` > `3D Object` > `URDF Model` and select the [URDF](http://wiki.ros.org/urdf) from your local directory. (Here select `Assets/Urdf/simox_ros/shadowhand.urdf`)
-* A GameObject is created and displayed in the [Unity](https://unity3d.com/) scene.<br />
+2. Copy the `.dae` mesh geometry files from `simox_ros/sr_grasp_description/meshes` to:
+```
+/Assets/Urdf/simox_ros/sr_grasp_description/simox_ros/sr_grasp_description/meshes
+```
+3. In [Unity](https://unity3d.com/) click `GameObject` > `3D Object` > `URDF Model` and select `shadowhand.urdf`.
+
+Here is an illustration of the resulting [Shadow Hand](https://www.shadowrobot.com/products/dexterous-hand/) GameObject which is directly imported into the scene.
 
 ![Shadow Hand in Unity](img/User_App_NoROS_ImportingURDFOnWindows_ShadowHand.PNG)
 
