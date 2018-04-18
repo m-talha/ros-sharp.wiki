@@ -1,4 +1,4 @@
-# 2. Application examples with [ROS](http://www.ros.org/) connection
+# 2. Application examples with [ROS](http://www.ros.org/) communication
 **Note:** This tutorial assumes that you have completed the previous tutorials:
 * [1.1 Unity on Windows](User_Inst_Unity3DOnWindows)
 * [1.2 Ubuntu on Oracle VM](User_Inst_UbuntuOnOracleVM)
