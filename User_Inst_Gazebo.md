@@ -11,6 +11,7 @@ In this tutorial it is explained how to setup [Gazebo](http://gazebosim.org/) fo
 ```
 $ sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-stable `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-stable.list'
 $ wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -
+$ sudo apt-get update
 $ sudo apt-get install gazebo7
 ```
  * Install the required packages
@@ -19,7 +20,7 @@ $ sudo apt-get install libgazebo7-*
 ```
  * Make sure that you now have the wanted Gazebo version
 ```
-$ gazebo - version
+$ gazebo --version
 ```
 
 **Note:** Visit the [gazebosim](http://gazebosim.org/tutorials/?tut=ros_wrapper_versions) webpage and its [tutorial](http://gazebosim.org/tutorials?tut=install_ubuntu) page for more details.
