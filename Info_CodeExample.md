@@ -5,10 +5,9 @@ using System;
 using RosSharp.RosBridgeClient;
 
 // commands on ROS system:
-// roscore
+// roslaunch rosbridge_server rosbridge_websocket.launch
 // rostopic echo /talker
 // rostopic pub /listener std_msgs/String "World!"
-// roslaunch rosbridge_server rosrbridge_websocket.launch
 
 public class HelloWorld
 {
@@ -17,13 +16,13 @@ public class HelloWorld
         RosSocket rosSocket = new RosSocket("ws://192.168.0.101:9090");
 
         // Publication:
-        int publication_id = rosSocket.Advertize("/talker", "std_msgs/String");
+        int publication_id = rosSocket.Advertise("/talker", "std_msgs/String");
 
         StandardString message = new StandardString();
         message.data = "Hello!";
         rosSocket.Publish(publication_id, message);
 
-        // Subscription Example:
+        // Subscription:
         int subscription_id = rosSocket.Subscribe("/listener", "std_msgs/String", subscriptionHandler);
 
         Console.WriteLine("Press any key to close...");
@@ -36,8 +35,6 @@ public class HelloWorld
         Console.WriteLine(standardString.data);
     }
 }
-
-
 ```
 
 ---
