@@ -27,11 +27,11 @@ A joystick connected to [Unity](https://unity3d.com/) is used to control the [Tu
 The [Gazebo](http://gazebosim.org/) simulation publishes the topics `/odom`, `/joint_states` and `/camera/rgb/image_raw/compressed`, which are captured by [Unity](https://unity3d.com/) using `rosbridge_websocket`. Finally, the captured messages are linked to the URDF model in [Unity](https://unity3d.com/).
 
 ## Preparation
-### Setting up the [Unity](https://unity3d.com/) scene: Linking URDF to [ROS#](https://github.com/siemens/ros-sharp)
+### Setting up the [Unity](https://unity3d.com/) scene
 
-* Import the [Unity](https://unity3d.com/) scene `GazeboSimulationScene.unity` from [here](https://github.com/siemens/ros-sharp/releases) and the required [Unity](https://unity3d.com/) scene will be complete and ready to use.
-* **OR:** Create the [Unity](https://unity3d.com/) scene from scratch by reproducing the steps shown in [this video](https://youtu.be/Oby36fUCg5Y) to learn more about particular components and how they interact.
-* Make sure that you followed [this tutorial](User_App_ROS_ImportingURDFFromROS). You should already have imported the URDF model to [Unity](https://unity3d.com/).
+* Compose the Unity scene `GazeboSimulationScene` by following [this video](https://youtu.be/Oby36fUCg5Y).
+* You can use [Assets/RosSharp/Scenes/GazeboSimulationScene.unity](https://github.com/siemens/ros-sharp/blob/master/Unity3D/Assets/RosSharp/Scenes/GazeboSimulationScene.unity) for reference. Please note that all  meshes and textures of the robot are missing in that scene since they are not included in [RosSharp.unitypackage](https://github.com/siemens/ros-sharp/releases/download/v1.2a/RosSharp.unitypackage). Instead, you should have already imported these resources into your Unity project as described in [the previous tutorial](https://github.com/siemens/ros-sharp/wiki/User_App_ROS_ImportingURDFFromROS).
+
 
 <!--- * Create an empty GameObject in the scene. Please rename it `RosConnector` for convenience. Click on `Add Component`, and add `RosConnector.cs`. Change the `Ros Bridge Server Url` to the address to the IP address of `enp0s8` mentioned earlier in [this tutorial](User_Inst_UbuntuOnOracleVM). `ws://xxx.xxx.xxx.xxx:9090`<br />
 

@@ -26,11 +26,11 @@ The movement of the mouse cursor in Ubuntu is used to control the [TurtleBot2](h
 In [Unity](https://unity3d.com/) the robot will move according to the captured movement of the mouse cursor in Ubuntu and the topics `/odom`, `/joint_states` and `/unity_image/compressed` are published for further processing using [ROS#](https://github.com/siemens/ros-sharp).
 
 ## Preparation
-### Setting up the [Unity](https://unity3d.com/) scene: Linking URDF to [ROS#](https://github.com/siemens/ros-sharp)
+### Setting up the [Unity](https://unity3d.com/) scene
 
-* Make sure that you followed [this tutorial](User_App_ROS_ImportingURDFFromROS). You should already have imported the URDF model to [Unity](https://unity3d.com/).
-* Import the [Unity](https://unity3d.com/) scene `UnitySimulationScene.unity` from [here](https://github.com/siemens/ros-sharp/releases) and the required [Unity](https://unity3d.com/) scene will be complete and ready to use.
-* **OR:** Create the [Unity](https://unity3d.com/) scene from scratch by reproducing the following steps shown in [this video](https://youtu.be/3VzD1oidwxo) to learn more about particular components and how they interact.
+* Compose the Unity scene `UnitySimulationScene` by following [this video](https://youtu.be/Oby36fUCg5Y).
+* You can use [Assets/RosSharp/Scenes/UnitySimulationScene.unity](https://github.com/siemens/ros-sharp/blob/master/Unity3D/Assets/RosSharp/Scenes/UnitySimulationScene.unity) for reference. Please note that all meshes and textures of the robot are missing in that scene since they are not included in [RosSharp.unitypackage](https://github.com/siemens/ros-sharp/releases/download/v1.2a/RosSharp.unitypackage). Instead, you should have already imported these resources into your Unity project as described in [the previous tutorial](https://github.com/siemens/ros-sharp/wiki/User_App_ROS_ImportingURDFFromROS).
+
 
 <!---* Create an empty GameObject in the scene. Rename it `RosConnector` for convenience. Drag and drop the script `RosConnector.cs` to this GameObject and change the `Ros Bridge Server Url` to the IP address of `enp0s8` mentioned earlier in [this tutorial](User_Inst_UbuntuOnOracleVM). `ws://xxx.xxx.xxx.xxx:9090`<br />
 * In the same GameObject `RosConnector` drag and drop the script `UrdfPatcher.cs` and link the URDF Model to the UrdfPatcher by dragging the object `turtlebot/base_footprint/base_link` and dropping it into the slot `Urdf Model` of the `Urdf Patcher`.
