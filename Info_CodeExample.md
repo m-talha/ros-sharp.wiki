@@ -16,14 +16,14 @@ public class HelloWorld
         RosSocket rosSocket = new RosSocket("ws://192.168.0.101:9090");
 
         // Publication:
-        int publication_id = rosSocket.Advertise("/talker", "std_msgs/String");
+        string publication_id = rosSocket.Advertise("/talker", "std_msgs/String");
 
         StandardString message = new StandardString();
         message.data = "Hello!";
         rosSocket.Publish(publication_id, message);
 
         // Subscription:
-        int subscription_id = rosSocket.Subscribe("/listener", "std_msgs/String", subscriptionHandler);
+        string subscription_id = rosSocket.Subscribe("/listener", "std_msgs/String", subscriptionHandler);
 
         Console.WriteLine("Press any key to close...");
         Console.ReadKey(true);
