@@ -28,7 +28,7 @@ In [Unity](https://unity3d.com/) the robot will move according to the captured m
 ## Preparation
 ### Setting up the [Unity](https://unity3d.com/) scene
 
-* Compose the Unity scene `UnitySimulationScene` by following [this video](https://youtu.be/Oby36fUCg5Y).
+* Compose the Unity scene `UnitySimulationScene` by following [this video](https://youtu.be/3VzD1oidwxo).
 * You can use [Assets/RosSharp/Scenes/UnitySimulationScene.unity](https://github.com/siemens/ros-sharp/blob/master/Unity3D/Assets/RosSharp/Scenes/UnitySimulationScene.unity) for reference. Please note that all meshes and textures of the robot are missing in that scene since they are not included in [RosSharp.unitypackage](https://github.com/siemens/ros-sharp/releases/download/v1.2a/RosSharp.unitypackage). Instead, you should have already imported these resources into your Unity project as described in [the previous tutorial](https://github.com/siemens/ros-sharp/wiki/User_App_ROS_ImportingURDFFromROS).
 
 
