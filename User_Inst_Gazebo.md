@@ -1,7 +1,7 @@
 # 1.4 [Gazebo](http://gazebosim.org/) Setup for VM
-**Note:** This tutorial assumes that you have completed the previous tutorials:
-* [1.2 Ubuntu on Oracle VM](UbuntuOnOracleVM)
-* [1.3 ROS on Ubuntu](ROSOnUbuntu)
+**Note:** This tutorial assumes that you have completed tutorials:
+* [1.2 Ubuntu on Oracle VM](User_Inst_UbuntuOnOracleVM)
+* [1.3 ROS on Ubuntu](User_Inst_ROSOnUbuntu)
 
 This tutorial shows how to install and setup [Gazebo](http://gazebosim.org/), which is used for robot simulation in [ROS](http://www.ros.org/).
 
@@ -23,7 +23,7 @@ $ gazebo --version
 
 **Note:** Visit the [gazebosim](http://gazebosim.org/tutorials/?tut=ros_wrapper_versions) webpage and its [tutorial](http://gazebosim.org/tutorials?tut=install_ubuntu) page for more details.
 
-##### Next tutorial: [1.5 TurtleBot2](TurtleBot2)
+##### Next tutorial: [1.5 TurtleBot2](User_Inst_TurtleBot2)
 
 ----
 © Siemens AG, 2018

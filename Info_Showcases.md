@@ -16,7 +16,7 @@
 
 	<center>
     <img src="img/Info_Showcases_Teleoperation.png" width="480" alt ="Teleoperation"/>
-	</center> 
+	</center>
 
 * **...visualize** your robot's actual state and sensor data in [Unity](https://unity3d.com/) ([video](https://youtu.be/wo3hwsPFEPY)).
 

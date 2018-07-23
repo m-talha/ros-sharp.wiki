@@ -1,6 +1,6 @@
 # 1.3 [ROS](http://www.ros.org/) on Ubuntu
-**Note:** This tutorial assumes that you have completed these tutorials:
-* [1.2 Ubuntu on Oracle VM](UbuntuOnOracleVM)
+**Note:** This tutorial assumes that you have completed tutorial:
+* [1.2 Ubuntu on Oracle VM](User_Inst_UbuntuOnOracleVM)
 
 
 ## Setting up ROS on Ubuntu VM
@@ -15,7 +15,7 @@ $ sudo apt-get install ros-kinetic-rosbridge-server
 See http://wiki.ros.org/rosbridge_suite for further information.
 
 
-##### Next tutorial: [1.4 Gazebo Setup on VM](Gazebo)
+##### Next tutorial: [1.4 Gazebo Setup on VM](User_Inst_Gazebo)
 
 ----
 © Siemens AG, 2017-2018

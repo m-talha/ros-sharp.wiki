@@ -1,5 +1,5 @@
 # 3.2 Animating a robot model in [Unity](https://unity3d.com/)
-**Note:** This tutorial assumes that you have completed the previous tutorials:
+**Note:** This tutorial assumes that you have completed tutorials:
 * [1.1 Unity on Windows](User_Inst_Unity3DOnWindows)
 * [3.1 Importing URDF on Windows](User_App_NoROS_ImportingURDFOnWindows)
 

@@ -7,12 +7,14 @@
 
 
 ## Videos
-* [YoutTube (Mar. 21, 2018): ROS#: Unity Simulation Example](https://youtu.be/3VzD1oidwxo)
-* [YoutTube (Mar. 9, 2018): ROS#: Gazebo Simulation Example](https://youtu.be/Oby36fUCg5Y)
+* [YoutTube (Mar. 21, 2018): ROS#: Unity Simulation Example (outdated version)](https://youtu.be/3VzD1oidwxo)
+* [YoutTube (Mar. 9, 2018): ROS#: Gazebo Simulation Example (outdated version)](https://youtu.be/Oby36fUCg5Y)
 * [YoutTube (Dec. 13, 2017): ROS#: Robot Simulation in Unity ](https://youtu.be/cjp75A_HBSs)
 * [YoutTube (Dec. 13, 2017): ROS#: Robot Visualization in Unity](https://youtu.be/wo3hwsPFEPY)
 * [YoutTube (Dec. 13, 2017): ROS#: Robot Teleoperation in Unity](https://youtu.be/OytzagQirrk)
 * [YoutTube (Dec. 13, 2017): ROS#: Robot Model Import to Unity](https://youtu.be/EhSbufLlvvc)
+* [YoutTube (July 23, 2018): ROS#: Unity Simulation Example](https://youtu.be/Ctv4BioS1Y0)
+* [YoutTube (July 23, 2018): ROS#: Gazebo Simulation Example](https://youtu.be/oh4BIE5qKoM)
 
 ---
 

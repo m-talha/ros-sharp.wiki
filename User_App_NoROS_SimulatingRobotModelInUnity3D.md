@@ -1,7 +1,7 @@
 # 3.2 Simulating a robot model in [Unity](https://unity3d.com/)
-**Note:** This tutorial assumes that you have completed the previous tutorials:
-* [1.1 Unity on Windows](../User_Inst/Unity3DOnWindows)
-* [3.1 Importing URDF on Windows](ImportingURDFOnWindows)
+**Note:** This tutorial assumes that you have completed tutorials:
+* [1.1 Unity on Windows](User_Inst_Unity3DOnWindows)
+* [3.1 Importing URDF on Windows](User_App_NoROS_ImportingURDFOnWindows)
 
 In this example the physical simulation is done by using motors in [Unity](https://unity3d.com/).
 Therefore, create a new GameObject `ShadowHandPatcher` and drag and drop the script `ShadowHandPatcher` to this GameObject and press `Apply`.
@@ -15,9 +15,9 @@ These scripts can be used for every joint.
 * In the `Joy Axis Joint Motor Writer (Script)` of this joint change `Max Velocity` to `100`
 * Define the `Axis Name` of the `Direct Joy Axis Receiver (Script)` (f.e. to `Fire1`) to set the desired input controller
 * In `Edit` > `Project Settings` > `Input` there is an overview of all input axes<br />
-![Input Manager](../img/User_App_NoROS_SimulatingRobotModelInUnity3D_InputManager.PNG)<br />
+![Input Manager](img/User_App_NoROS_SimulatingRobotModelInUnity3D_InputManager.PNG)<br />
 * After pressing play, pushing `a` and `s` respectively will move the joints <br />
-![Moving Shadow Hand](../img/User_App_NoROS_SimulatingRobotModelInUnity3D_ShadowHand.png)<br />
+![Moving Shadow Hand](img/User_App_NoROS_SimulatingRobotModelInUnity3D_ShadowHand.PNG)<br />
 
 ----
 © Siemens AG, 2017-2018
