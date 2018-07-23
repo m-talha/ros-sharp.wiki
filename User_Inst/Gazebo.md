@@ -1,13 +1,11 @@
 # 1.4 [Gazebo](http://gazebosim.org/) Setup for VM
 **Note:** This tutorial assumes that you have completed the previous tutorials:
-* [1.2 Ubuntu on Oracle VM](User_Inst_UbuntuOnOracleVM)
-* [1.3 ROS on Ubuntu](User_Inst_ROSOnUbuntu)
+* [1.2 Ubuntu on Oracle VM](UbuntuOnOracleVM)
+* [1.3 ROS on Ubuntu](ROSOnUbuntu)
 
-In this tutorial it is explained how to setup [Gazebo](http://gazebosim.org/) for robot simulation in [ROS](http://www.ros.org/).
+This tutorial shows how to install and setup [Gazebo](http://gazebosim.org/), which is used for robot simulation in [ROS](http://www.ros.org/).
 
-**Note:** Due to the use of Oracle VM VirtualBox, there may occur a rendering issue with [Gazebo](http://gazebosim.org/). In order to avoid this, [Gazebo](http://gazebosim.org/) version 7.11.0 is used, which is provided in The OSRF repository.
-
- * Setup your computer to accept software from packages.osrfoundation.org and install the Gazebo7 packages.
+ * Using the following commands, setup your Ubuntu VM to accept software from packages.osrfoundation.org and install the Gazebo7 packages.
 ```
 $ sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-stable `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-stable.list'
 $ wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -
@@ -18,12 +16,14 @@ $ sudo apt-get install gazebo7
 ```
 $ sudo apt-get install libgazebo7-*
 ```
- * Make sure that you now have the wanted Gazebo version
+ * Make sure that you now have the prefered Gazebo version. (**Note:** Due to the use of Oracle VM VirtualBox, there may occur a rendering issue with [Gazebo](http://gazebosim.org/). In order to avoid this, we use [Gazebo](http://gazebosim.org/) version 7.11.0.)
 ```
 $ gazebo --version
 ```
 
 **Note:** Visit the [gazebosim](http://gazebosim.org/tutorials/?tut=ros_wrapper_versions) webpage and its [tutorial](http://gazebosim.org/tutorials?tut=install_ubuntu) page for more details.
+
+##### Next tutorial: [1.5 TurtleBot2](TurtleBot2)
 
 ----
 © Siemens AG, 2018

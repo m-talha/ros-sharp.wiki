@@ -1,18 +1,21 @@
 # 1.3 [ROS](http://www.ros.org/) on Ubuntu
-**Note:** This tutorial assumes that you have completed the previous tutorials:
-* [1.2 Ubuntu on Oracle VM](User_Inst_UbuntuOnOracleVM)
+**Note:** This tutorial assumes that you have completed these tutorials:
+* [1.2 Ubuntu on Oracle VM](UbuntuOnOracleVM)
 
+
+## Setting up ROS on Ubuntu VM
 * Follow [this tutorial](http://wiki.ros.org/kinetic/Installation/Ubuntu) to install [ROS](http://www.ros.org/) Kinetic
 * Follow [this tutorial](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) to install and configure the  [ROS](http://www.ros.org/) environment
-
-## [ROS](http://www.ros.org/) setup hints
 * Install `rosbridge-suite` via
 ```
 $ sudo apt-get install ros-kinetic-rosbridge-server
 ```
+* Place the [file_server](https://github.com/siemens/ros-sharp/tree/master/ROS/file_server) package in the `src` folder of your Catkin workspace, then build by running `$ catkin_make` from the root folder of your catkin workspace. (Your catkin workspace is found in the home directory of the Ubuntu VM, and is usually called catkin_ws).
+
 See http://wiki.ros.org/rosbridge_suite for further information.
-* Place the [file_server](https://github.com/siemens/ros-sharp/tree/master/ROS/file_server) package in the `src` folder of your catkin workspace
-* Build by running `$ catkin_make` from the root folder of your catkin workspace
+
+
+##### Next tutorial: [1.4 Gazebo Setup on VM](Gazebo)
 
 ----
 © Siemens AG, 2017-2018

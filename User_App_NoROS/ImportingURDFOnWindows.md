@@ -1,7 +1,7 @@
 # 3.1 Importing a URDF on Windows
 **Note:** This tutorial assumes that you have completed the previous tutorials:
-* [1.1 Unity on Windows](User_Inst_Unity3DOnWindows)
-* [1.6 Shadow Hand](User_Inst_ShadowHand)
+* [1.1 Unity on Windows](../User_Inst/Unity3DOnWindows)
+* [1.6 Shadow Hand](../User_Inst/ShadowHand)
 </br>
 
 ## Copy the Model data into the Unity Asset folder
@@ -24,7 +24,9 @@
 
 Here is an illustration of the resulting [Shadow Hand](https://www.shadowrobot.com/products/dexterous-hand/) GameObject which is directly imported into the scene.
 
-![Shadow Hand in Unity](img/User_App_NoROS_ImportingURDFOnWindows_ShadowHand.PNG)
+![Shadow Hand in Unity](../img/User_App_NoROS_ImportingURDFOnWindows_ShadowHand.PNG)
+
+##### Next tutorial: [3.2 Simulating a robot model in Unity](SimulatingRobotModelInUnity3D)
 
 ----
 © Siemens AG, 2017-2018
