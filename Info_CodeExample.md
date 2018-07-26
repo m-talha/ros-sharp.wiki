@@ -1,41 +1,44 @@
-A simple Publisher/Subscriber Example:
+### A Simple Publisher & Subscriber Example: ###
 
 ```cs
 using System;
 using RosSharp.RosBridgeClient;
+using std_msgs = RosSharp.RosBridgeClient.Messages.Standard;
 
-// commands on ROS system:
-// roslaunch rosbridge_server rosbridge_websocket.launch
-// rostopic echo /talker
-// rostopic pub /listener std_msgs/String "World!"
-
-public class HelloWorld
+public class ConsoleExample
 {
     public static void Main(string[] args)
     {
-        RosSocket rosSocket = new RosSocket("ws://192.168.0.101:9090");
+        // WebSocket Connection:
+        RosSocket rosSocket = new RosSocket(new RosBridgeClient.Protocols.WebSocketNetProtocol("ws://xxx.xxx.xxx.xxx:9090"));
 
         // Publication:
-        string publication_id = rosSocket.Advertise("/talker", "std_msgs/String");
-
-        StandardString message = new StandardString();
-        message.data = "Hello!";
+        string publication_id = rosSocket.Advertise<std_msgs.String>("publication_test");
+        std_msgs.String message = new std_msgs.String("publication test message data");
         rosSocket.Publish(publication_id, message);
 
         // Subscription:
-        string subscription_id = rosSocket.Subscribe("/listener", "std_msgs/String", subscriptionHandler);
+        string subscription_id = rosSocket.Subscribe<std_msgs.String>("/subscription_test", SubscriptionHandler);
+        subscription_id = rosSocket.Subscribe<std_msgs.String>("/subscription_test", SubscriptionHandler);
 
         Console.WriteLine("Press any key to close...");
         Console.ReadKey(true);
         rosSocket.Close();
     }
-    private static void subscriptionHandler(Message message)
+
+    private static void SubscriptionHandler(std_msgs.String message)
     {
-        StandardString standardString = (StandardString)message;
-        Console.WriteLine(standardString.data);
+        Console.WriteLine((message).data);
     }
 }
 ```
+
+Commands to execute on ROS system prior to startup:
+* `roslaunch rosbridge_server rosbridge_websocket.launch`
+* `rostopic echo /publication_test`
+* `rostopic pub /subscription_test std_msgs/String "subscription test message data"`
+
+Please find a similar console example including ROS services [here](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClientTest/RosSocketConsoleExample.cs).
 
 ---
 
