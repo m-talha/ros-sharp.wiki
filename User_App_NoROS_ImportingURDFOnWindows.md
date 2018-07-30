@@ -18,7 +18,7 @@
 ```
 2. Copy the `.dae` mesh geometry files from `simox_ros/sr_grasp_description/meshes` to:
 ```
-/Assets/Urdf/simox_ros/sr_grasp_description/simox_ros/sr_grasp_description/meshes
+/Assets/Urdf/simox_ros/sr_grasp_description/meshes
 ```
 3. In [Unity](https://unity3d.com/) click `GameObject` > `3D Object` > `URDF Model` and select `shadowhand.urdf`.
 
