@@ -43,19 +43,23 @@ A wrapper for [websocket-sharp](https://github.com/sta/websocket-sharp).
 * requires additional assembly `websocket-sharp.dll`
 * not compatible with e.g. UWP
 
+### 3. [WebSocketUWPProtocol](https://github.com/dwhit/ros-sharp/blob/WebSocketUWP/Libraries/RosBridgeClient/Protocols/WebSocketUWPProtocol.cs)
+
+A  WebSocket client for UWP using [Windows.NetWorking.Sockets](https://docs.microsoft.com/de-de/windows/uwp/networking/websockets).
+* a running ROS# version with this protocol is hosted on [@dwhit 's fork](https://github.com/dwhit/ros-sharp/tree/WebSocketUWP/).
+
 ## Platform Compatibility Overview:
 
-| Platform | WebSocketNetProtocol | WebSocketSharpProtocol |
-|---|:-:|:-:|
-| Windows 7  | no   | yes  |
-| Windows 8+ | yes  | yes  |
-| Ubuntu     | ?    | yes  |
-| UWP        | ?    | no   |
-| iOS        | ?    | yes  |
+| Platform | WebSocketNetProtocol | WebSocketSharpProtocol | WebSocketUWPProtocol |
+|---|:-:|:-:|:-:|
+| Windows 7  | no   | yes  | no   |
+| Windows 8+ | yes  | yes  | no   |
+| Ubuntu     | ?    | yes  | no   |
+| UWP        | no   | no   | yes  |
+| iOS        | ?    | yes  | no  |
 
 If you tested a protocol on a new platform,
 and can contribute with new info in above table, please do!
-
 
 ----
 © Siemens AG, 2017-2018
