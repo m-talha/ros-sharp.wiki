@@ -10,7 +10,7 @@ Please begin your _new_ files with the following header:
 ```
 /*
 © <your company>, <year>
-Author: <your name> <optionally (your e-mail adress)>
+Author: <your name> <optionally (your e-mail address)>
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
 You may obtain a copy of the License at
@@ -27,7 +27,7 @@ limitations under the License.
 
 In files that you _modify_ in your pull request, please add the following comment directly below the header:
 ```
-// <your modifications> (C) <your company>, <year>, <your name> <optionally (your e-mail adress)>
+// <your modifications> (C) <your company>, <year>, <your name> <optionally (your e-mail address)>
 ```
 
 ## Other License ##
