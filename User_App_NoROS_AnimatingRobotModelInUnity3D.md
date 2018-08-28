@@ -13,7 +13,7 @@ These scripts can be used for every joint.
  * `ffmiddle (revolute Joint: FFJ2)`: `2`
  * `thdistal (revolute Joint: THJ1)`: `1`
  * `wrist (revolute Joint: WRJ2)`: `0.5`
-* In each of these joints define the `Axis Name` of the `Joy Axis Input Passer (Script)` (f.e. to `Fire1`) to set the desired input controller
+* In each of these joints define the `Axis Name` of the `Joy Axis Input Passer (Script)` (e.g., to `Fire1`) to set the desired input controller
 * In `Edit` > `Project Settings` > `Input` there is an overview of all input axes<br />
 ![Input Manager](img/User_App_NoROS_SimulatingRobotModelInUnity3D_InputManager.PNG)<br />
 * After pressing play, pushing `a` and `s` respectively will move the joints <br />
