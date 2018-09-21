@@ -1,4 +1,4 @@
-# [<img src="img/Home_RosSharpLogo.png" width="480" alt ="ROS#"/>](https://github.com/siemens/ros-sharp) #
+# [<img src="img/Home_RosSharpLogo.png" width="480" alt ="ROS#"/>](https://github.com/siemens/ros-sharp)
 
 ## User Documentation
 ### [1. Installation and Configuration](User_Inst_InstallationAndConfiguration)
@@ -11,15 +11,15 @@
 * [1.7 Gazebo Simulation Example Setup](User_Inst_GazeboSimulationExample)
 * [1.8 Unity Simulation Example Setup](User_Inst_UnitySimulationExample)
 
-
 ### [2. Application examples with ROS communication](User_App_ROS_ApplicationExamplesWithROSConnection)
-* [2.1 Importing a URDF from ROS](User_App_ROS_ImportingURDFFromROS)
+* [2.1 Import a URDF from ROS](User_App_ROS_ImportURDFFromROS)
 * [2.2 Gazebo Simulation Example](User_App_ROS_GazeboSimulationExample)
 * [2.3 Unity Simulation Example](User_App_ROS_UnitySimulationExample)
 
 ### [3. Application examples without ROS communication](User_App_NoROS_ApplicationExamplesWithoutROSConnection)
-* [3.1 Importing a URDF on Windows](User_App_NoROS_ImportingURDFOnWindows)
-* [3.2 Animating a robot model in Unity](User_App_NoROS_AnimatingRobotModelInUnity3D)
+* [3.1 Import a URDF on Windows](User_App_NoROS_ImportURDFOnWindows)
+* [3.2 Create, Modify and Export a URDF Model](User_App_NoROS_ExportURDFOnWindows)
+* [3.3 Animate a Robot Model in Unity](User_App_NoROS_AnimateRobotModelInUnity3D)
 
 ## Developer Documentation
 * [How to add new Message Types](Dev_NewMessageTypes)

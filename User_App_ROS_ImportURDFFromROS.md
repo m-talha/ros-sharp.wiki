@@ -1,4 +1,4 @@
-# 2.1 Importing a URDF from [ROS](http://www.ros.org/)
+# 2.1 Import a URDF from [ROS](http://www.ros.org/)
 **Note:** This tutorial assumes that you have completed tutorial:
 [1 - Installation and Configuration](User_Inst_InstallationAndConfiguration).
 
@@ -9,13 +9,13 @@ $ roslaunch file_server publish_description_turtlebot2.launch
 * In Unity go to `RosBridgeClient` > `Import URDF Assets...`
 * In the dialog box, change the address to the IP address of `enp0s8` mentioned earlier in [tutorial 1.2](User_Inst_UbuntuOnOracleVM)
 * Change the port to `9090` as displayed in the `roslaunch` terminal. `ws://xxx.xxx.xxx.xxx:9090`<br />
-![UrdfImporter](img/User_App_ROS_ImportingURDFFromROS_URDFImporter.PNG)<br />
+![UrdfImporter](img/User_App_ROS_ImportURDFFromROS_URDFImporter.PNG)<br />
 * Initiate the import by clicking the button `Read Robot Description`.
 
 * The following dialog box appears<br />
-![URDF Assets imported](img/User_App_ROS_ImportingURDFFromROS_DialogBox.PNG)<br />
+![URDF Assets imported](img/User_App_ROS_ImportURDFFromROS_DialogBox.PNG)<br />
 * Click `Yes`. This leads to a creation of a GameObject in the scene<br />
-![Robot in Unity](img/User_App_ROS_ImportingURDFFromROS_TurtleBot2.PNG)<br />
+![Robot in Unity](img/User_App_ROS_ImportURDFFromROS_TurtleBot2.PNG)<br />
 
 
 ##### Next tutorial: [2.2 Gazebo Simulation Example](User_App_ROS_GazeboSimulationExample)

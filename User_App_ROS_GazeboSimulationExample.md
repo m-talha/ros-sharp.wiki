@@ -1,7 +1,7 @@
 # 2.2 [Gazebo](http://gazebosim.org/) Simulation Example
 **Note:** This tutorial assumes that you have completed tutorials:
 * [1 - Installation and Configuration](User_Inst_InstallationAndConfiguration)
-* [2.1 Importing a URDF from ROS](User_App_ROS_ImportingURDFFromROS)
+* [2.1 Import a URDF from ROS](User_App_ROS_ImportURDFFromROS)
 
 ## Overview
 This application of [ROS#](https://github.com/siemens/ros-sharp) illustrates the communication between [Unity](https://unity3d.com/) and [ROS](http://www.ros.org/) in which the real time simulation takes place in [Gazebo](http://gazebosim.org/) on the [ROS](http://www.ros.org/) side. The following figure illustrates the general schema of the application.
@@ -24,8 +24,8 @@ The [Gazebo](http://gazebosim.org/) simulation publishes the topics `/odom`, `/j
 
 ## Preparation
 ### Setting up the [Unity](https://unity3d.com/) scene
-* Compose the Unity scene `GazeboSimulationScene` by following [this video](https://youtu.be/oh4BIE5qKoM).
-* You can use [Assets/RosSharp/Scenes/GazeboSimulationScene.unity](https://github.com/siemens/ros-sharp/blob/master/Unity3D/Assets/RosSharp/Scenes/GazeboSimulationScene.unity) for reference. Please note that meshes and textures of the robot are not included in this Unity project. Instead please import them yourself as described in [Section 2.1](User_App_ROS_ImportingURDFFromROS).
+* Compose the Unity scene `GazeboSimulationScene` by following [this video](https://youtu.be/KUZt7lkc0kM).
+* You can use [Assets/RosSharp/Scenes/GazeboSimulationScene.unity](https://github.com/siemens/ros-sharp/blob/master/Unity3D/Assets/RosSharp/Scenes/GazeboSimulationScene.unity) for reference. Please note that meshes and textures of the robot are not included in this Unity project. Instead please import them yourself as described in [Section 2.1](User_App_ROS_ImportURDFFromROS).
 
 <!---
 Steps taken in video to create scene:
@@ -67,12 +67,12 @@ As soon as all ROS nodes are launched, the robot in both simulations is ready to
 [INFO] [1520503574.736412, 58.380000]: [Client 0] Subscribed to /odom
 ```
 * After clicking the refresh button in the `rqt_graph`, a network similar to the following figure appears:
-![rqt_graph](img/User_App_ROS_GazeboSimulationExample_RQTGraph.PNG)<br />
+![rqt_graph](img/User_App_ROS_GazeboSimulationExample_RQTGraph.PNG)
 Here you see that the topic`/sensor_msgs/joy` is published by [Unity](https://unity3d.com/), and the topics `/odom`, `/joint_states` and `/camera/rgb/image_raw/compressed` are subscribed by [Unity](https://unity3d.com/) using `rosbridge_websocket`.
 * Pressing the controller buttons or the arrow keys will move the robot in [Gazebo](http://gazebosim.org/) and in [Unity](https://unity3d.com/). Furthermore, the camera image of the [TurtleBot2](http://www.turtlebot.com/turtlebot2/) in [Gazebo](http://gazebosim.org/) is projected onto a plane in [Unity](https://unity3d.com/) for illustrative purposes.
-![playbutton](img/User_App_ROS_GazeboSimulationExample_Execution.PNG)<br />
+![playbutton](img/User_App_ROS_GazeboSimulationExample_Execution.PNG)
 
-The whole process of preparation and execution can be seen in [the video](https://youtu.be/oh4BIE5qKoM) mentioned above.
+The whole process of preparation and execution can be seen in [the video](https://youtu.be/KUZt7lkc0kM) mentioned above.
 
 
 ##### Next tutorial: [2.3 Unity Simulation Example](User_App_ROS_UnitySimulationExample)

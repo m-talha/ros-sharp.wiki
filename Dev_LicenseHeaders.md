@@ -27,7 +27,7 @@ limitations under the License.
 
 In files that you _modify_ in your pull request, please add the following comment directly below the header:
 ```
-// <your modifications> (C) <your company>, <year>, <your name> <optionally (your e-mail address)>
+// <your modifications> (C) <your company>, <year>, <your name> <your e-mail address (optional)>
 ```
 
 ## Other License ##

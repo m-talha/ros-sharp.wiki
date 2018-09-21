@@ -12,12 +12,13 @@
 [**1.7** Gazebo Simulation Example Setup](User_Inst_GazeboSimulationExample)<br />
 [**1.8** Unity Simulation Example Setup](User_Inst_UnitySimulationExample)<br /><br />
 [**2.** Application examples with ROS communication](User_App_ROS_ApplicationExamplesWithROSConnection)<br />
-[**2.1** Importing a URDF from ROS](User_App_ROS_ImportingURDFFromROS)<br />
+[**2.1** Import a URDF from ROS](User_App_ROS_ImportURDFFromROS)<br />
 [**2.2** Gazebo Simulation Example](User_App_ROS_GazeboSimulationExample)<br />
 [**2.3** Unity Simulation Example](User_App_ROS_UnitySimulationExample)<br /><br />
 [**3.** Application examples without ROS communication](User_App_NoROS_ApplicationExamplesWithoutROSConnection)<br />
-[**3.1** Importing a URDF on Windows](User_App_NoROS_ImportingURDFOnWindows)<br />
-[**3.2** Animating a robot model in Unity](User_App_NoROS_AnimatingRobotModelInUnity3D)<br />
+[**3.1** Import a URDF on Windows](User_App_NoROS_ImportURDFOnWindows)<br />
+[**3.2** Create, Modify and Export a URDF Model](User_App_NoROS_ExportURDFOnWindows)<br />
+[**3.3** Animate a Robot Model in Unity](User_App_NoROS_AnimateRobotModelInUnity3D)
 
 ## Developer Documentation
 

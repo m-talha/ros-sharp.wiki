@@ -1,7 +1,7 @@
-# 3.2 Animating a robot model in [Unity](https://unity3d.com/)
+# 3.3 Animate a Robot Model in [Unity](https://unity3d.com/)
 **Note:** This tutorial assumes that you have completed tutorials:
 * [1.1 Unity on Windows](User_Inst_Unity3DOnWindows)
-* [3.1 Importing URDF on Windows](User_App_NoROS_ImportingURDFOnWindows)
+* [3.1 Import URDF on Windows](User_App_NoROS_ImportURDFOnWindows)
 
 To move the imported robot by manipulating the joint transform, two additional scripts are required:
 * `JoyAxisJointTransformWriter.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/MessageHandling/`)
@@ -15,9 +15,9 @@ These scripts can be used for every joint.
  * `wrist (revolute Joint: WRJ2)`: `0.5`
 * In each of these joints define the `Axis Name` of the `Joy Axis Input Passer (Script)` (e.g., to `Fire1`) to set the desired input controller
 * In `Edit` > `Project Settings` > `Input` there is an overview of all input axes<br />
-![Input Manager](img/User_App_NoROS_SimulatingRobotModelInUnity3D_InputManager.PNG)<br />
+![Input Manager](img/User_App_NoROS_AnimateRobotModelInUnity3D_InputManager.PNG)
 * After pressing play, pushing `a` and `s` respectively will move the joints <br />
-![Moving Shadow Hand](img/User_App_NoROS_SimulatingRobotModelInUnity3D_MovingShadowHand.png)<br />
+![Moving Shadow Hand](img/User_App_NoROS_AnimateRobotModelInUnity3D_MovingShadowHand.png)
 
 ----
 © Siemens AG, 2017-2018
