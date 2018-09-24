@@ -5,8 +5,7 @@
 ## Setting up Unity
 * Start Unity and follow on screen instructions to sign in/create an account
 * Create a new project
-* Import the ROS# asset package by going to `Assets` > `Import Package` > `Custom Package...` and select `RosSharp.unitypackage` from [ros-sharp/Release](https://github.com/siemens/ros-sharp/releases)
-* Select all sources and press `Import`
+* Copy the [RosSharp folder](https://github.com/siemens/ros-sharp/tree/master/Unity3D/Assets/RosSharp) from the latest commit of our [repository](https://github.com/siemens/ros-sharp) into the Assets folder of your Unity project.
 
 **Note:** Make sure that Unity is using .NET Framework 4.x, since it is required by RosBridgeClient. To do this:
 * In the Unity menu, go to `Edit` > `Project Settings` > `Player`.
