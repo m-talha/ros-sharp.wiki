@@ -1,7 +1,7 @@
-# 2.3 [Unity](https://unity3d.com/) Simulation Example
+# 2.4 [Unity](https://unity3d.com/) Simulation Example
 **Note:** This tutorial assumes that you have completed tutorials:
 * [1 - Installation and Configuration](User_Inst_InstallationAndConfiguration)
-* [2.1 Import a URDF from ROS](User_App_ROS_ImportURDFFromROS)
+* [2.1 Import a URDF from ROS](User_App_ROS_TransferURDFFromROS)
 
 ## Overview
 This application of [ROS#](https://github.com/siemens/ros-sharp) illustrates the communication between [Unity](https://unity3d.com/) and [ROS](http://www.ros.org/) in which the real time simulation takes place in [Unity](https://unity3d.com/). The following figure illustrates the general schema of the application.
@@ -26,7 +26,7 @@ In [Unity](https://unity3d.com/) the robot will move according to the captured m
 ### Setting up the [Unity](https://unity3d.com/) scene
 
 * Compose the Unity scene `UnitySimulationScene` by following [this video](https://youtu.be/sup2Tdxt1ko).
-* You can use [Assets/RosSharp/Scenes/UnitySimulationScene.unity](https://github.com/siemens/ros-sharp/blob/master/Unity3D/Assets/RosSharp/Scenes/UnitySimulationScene.unity) for reference. Please note that meshes and textures of the robot are not included in this Unity project. Instead please import them yourself as described in [Section 2.1](User_App_ROS_ImportURDFFromROS).
+* You can use [Assets/RosSharp/Scenes/UnitySimulationScene.unity](https://github.com/siemens/ros-sharp/blob/master/Unity3D/Assets/RosSharp/Scenes/UnitySimulationScene.unity) for reference. Please note that meshes and textures of the robot are not included in this Unity project. Instead please import them yourself as described in [Section 2.1](User_App_ROS_TransferURDFFromROS).
 
 <!---
 Steps taken in video to create scene:
