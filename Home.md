@@ -31,6 +31,7 @@
 ## General Information
 * [Application Showcases](Info_Showcases)
 * [Publications](Info_Publications)
+* [Contributors and Acknowledgements](Info_Acknowledgements)
 
 ----
 © Siemens AG, 2017-2018
