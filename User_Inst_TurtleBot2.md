@@ -9,7 +9,12 @@ This tutorial explains how to set up the example robot [TurtleBot2](http://www.t
 ```
 $ sudo apt-get install ros-kinetic-turtlebot ros-kinetic-turtlebot-apps ros-kinetic-turtlebot-interactions ros-kinetic-turtlebot-simulator ros-kinetic-kobuki-ftdi ros-kinetic-ar-track-alvar-msgs ros-kinetic-turtlebot-gazebo
 ```
-
+* Set the required environment variables:
+```
+$ export TURTLEBOT_BASE=roomba
+$ export TURTLEBOT_STACKS=circles
+$ export export TURTLEBOT_3D_SENSOR=kinect
+```
 ##### Next tutorial: [1.6 Shadow Hand](User_Inst_ShadowHand)
 
 ----
