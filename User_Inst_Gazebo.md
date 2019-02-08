@@ -16,7 +16,7 @@ $ sudo apt-get install gazebo7
 ```
 $ sudo apt-get install libgazebo7-*
 ```
- * Make sure that you now have the prefered Gazebo version. (**Note:** Due to the use of Oracle VM VirtualBox, there may occur a rendering issue with [Gazebo](http://gazebosim.org/). In order to avoid this, we use [Gazebo](http://gazebosim.org/) version 7.11.0.)
+ * Make sure that you now have the prefered Gazebo version. (**Note:** Due to the use of Oracle VM VirtualBox, there may occur a rendering issue with [Gazebo](http://gazebosim.org/). In order to avoid this, we use [Gazebo](http://gazebosim.org/) version 7.x.x.)
 ```
 $ gazebo --version
 ```
