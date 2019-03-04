@@ -5,7 +5,7 @@
 * Via the `RosBridgeClient > Generate Messages` menu.
 
 The following editor window creates action messages which are used in [actionlib tutorials](http://wiki.ros.org/actionlib_tutorials/Tutorials/SimpleActionServer%28ExecuteCallbackMethod%29) .
-![Message Generation](img/Dev_NewMessageTypes_example.PNG)<br />
+![](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/Dev_NewMessageTypes_example.png)
 
 
 
