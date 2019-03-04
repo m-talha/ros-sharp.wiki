@@ -1,8 +1,19 @@
 # How to add new Message Types
 
+## Option 1: Generate Message Types in Unity
+
+* Via the `RosBridgeClient > Generate Messages` menu.
+
+The following editor window creates action messages which are used in [actionlib tutorials](http://wiki.ros.org/actionlib_tutorials/Tutorials/SimpleActionServer%28ExecuteCallbackMethod%29) .
+![Message Generation](img/Dev_NewMessageTypes_example.PNG)<br />
+
+
+
+## Option 2: Generate Messages in the RosbridgeClient Library
+
 ### 1. Declare a new message type
 
-Add a new class in [`Libraries\RosBridgeClient\Messages`](https://github.com/siemens/ros-sharp/tree/master/Libraries/RosBridgeClient/Messages) or any of its subfolders, and make it extend the [Message](https://github.com/siemens/ros-sharp/blob/master/RosBridgeClient/Message.cs) class. 
+Add a new class in [`Libraries\RosBridgeClient\Messages`](https://github.com/siemens/ros-sharp/tree/master/Libraries/RosBridgeClient/Messages) or any of its subfolders, and make it extend the [Message](https://github.com/siemens/ros-sharp/blob/master/RosBridgeClient/Message.cs) class.
 
 ```
 using Newtonsoft.Json;
@@ -22,7 +33,7 @@ namespace RosSharp.RosBridgeClient.Messages.Standard
     }
 }
 ```
-         
+
 ### 2. Build [RosSharp.sln](https://github.com/siemens/ros-sharp/blob/master/Libraries) in Visual Studio
 
 * Open [`Libraries\RosSharp.sln`](https://github.com/siemens/ros-sharp/blob/master/Libraries) in Visual Studio
