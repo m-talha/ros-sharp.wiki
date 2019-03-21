@@ -4,8 +4,8 @@
 * [3.1 Import URDF on Windows](User_App_NoROS_ImportURDFOnWindows)
 
 To move the imported robot by manipulating the joint transform, two additional scripts are required:
-* `JoyAxisJointTransformWriter.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/MessageHandling/`)
-* `JoyAxisInputPasser.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/MessageHandling/`)
+* `JoyAxisJointTransformWriter.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/RosBridgeClient/MessageHandling/`)
+* `JoyAxisInputPasser.cs` (`/PATH_TO_YOUR_UNITY_PROJECT/Assets/RosSharp/Scripts/RosBridgeClient/MessageHandling/`)
 
 These scripts can be used for every joint.
 * Drag and drop the two scripts from the Project window to the Hierarchy window to the desired joint. (In this example the `ffmiddle (revolute Joint: FFJ2)`, `thdistal (revolute Joint: THJ1)` and `wrist (revolute Joint: WRJ2)` are used)
